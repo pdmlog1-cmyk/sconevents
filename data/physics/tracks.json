@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "quantum-error-correction",
+      "title": "Quantum Error Correction",
+      "tagline": "Examine error-correcting codes and the first logical qubits where adding hardware reduces errors instead of multiplying them.",
+      "details": "Examine error-correcting codes and the first logical qubits where adding hardware reduces errors instead of multiplying them.",
+      "subtopics": [
+        "Surface and LDPC codes",
+        "Logical qubit demonstrations",
+        "Decoding and real-time control",
+        "Fault-tolerance thresholds"
+      ]
+    },
+    {
+      "id": "quantum-hardware-platforms",
+      "title": "Quantum Hardware Platforms",
+      "tagline": "Compare the leading quantum hardware platforms, their scaling paths and the engineering challenges each one faces.",
+      "details": "Compare the leading quantum hardware platforms, their scaling paths and the engineering challenges each one faces.",
+      "subtopics": [
+        "Neutral-atom arrays",
+        "Trapped-ion systems",
+        "Superconducting circuits",
+        "Scaling and connectivity"
+      ]
+    },
+    {
+      "id": "quantum-sensing-optical-clocks",
+      "title": "Quantum Sensing & Clocks",
+      "tagline": "Discuss quantum sensors and optical clocks that measure time, fields and gravity with unprecedented precision.",
+      "details": "Discuss quantum sensors and optical clocks that measure time, fields and gravity with unprecedented precision.",
+      "subtopics": [
+        "Optical lattice clocks",
+        "Atom interferometry",
+        "Magnetometry",
+        "Redefinition of the second"
+      ]
+    },
+    {
+      "id": "quantum-simulation-advantage",
+      "title": "Quantum Simulation",
+      "tagline": "Explore analogue and digital quantum simulation and the evidence for problems where quantum devices beat classical computers.",
+      "details": "Explore analogue and digital quantum simulation and the evidence for problems where quantum devices beat classical computers.",
+      "subtopics": [
+        "Analogue simulators",
+        "Many-body dynamics",
+        "Advantage benchmarks",
+        "Classical simulation limits"
+      ]
+    },
+    {
+      "id": "attosecond-ultrafast",
+      "title": "Attosecond Science",
+      "tagline": "Review attosecond light sources and experiments that capture electron motion in atoms, molecules and solids.",
+      "details": "Review attosecond light sources and experiments that capture electron motion in atoms, molecules and solids.",
+      "subtopics": [
+        "High-harmonic generation",
+        "Attosecond spectroscopy",
+        "Electron dynamics",
+        "X-ray free-electron lasers"
+      ]
+    },
+    {
+      "id": "topological-matter",
+      "title": "Topological Matter",
+      "tagline": "Discuss topological materials, moiré systems and other emergent quantum phases of matter.",
+      "details": "Discuss topological materials, moiré systems and other emergent quantum phases of matter.",
+      "subtopics": [
+        "Topological insulators",
+        "Moiré and twisted materials",
+        "Unconventional superconductivity",
+        "Quantum spin liquids"
+      ]
+    },
+    {
+      "id": "photonics-lasers",
+      "title": "Photonics & Lasers",
+      "tagline": "Explore integrated photonics, nonlinear optics and new laser sources, from the laboratory to applications.",
+      "details": "Explore integrated photonics, nonlinear optics and new laser sources, from the laboratory to applications.",
+      "subtopics": [
+        "Integrated photonics",
+        "Frequency combs",
+        "Nonlinear and quantum optics",
+        "High-power lasers"
+      ]
+    },
+    {
+      "id": "soft-matter-biophysics",
+      "title": "Soft Matter & Biophysics",
+      "tagline": "Examine the physics of soft materials, living systems and active matter that moves and organises itself.",
+      "details": "Examine the physics of soft materials, living systems and active matter that moves and organises itself.",
+      "subtopics": [
+        "Active matter",
+        "Biological physics",
+        "Polymers and colloids",
+        "Mechanobiology"
+      ]
+    },
+    {
+      "id": "dark-energy-cosmology",
+      "title": "Dark Energy & Cosmology",
+      "tagline": "Discuss survey evidence that dark energy may evolve over time, and the precision measurements that will test it.",
+      "details": "Discuss survey evidence that dark energy may evolve over time, and the precision measurements that will test it.",
+      "subtopics": [
+        "Large-scale structure surveys",
+        "Baryon acoustic oscillations",
+        "The Hubble tension",
+        "Alternative cosmologies"
+      ]
+    },
+    {
+      "id": "space-telescopes-early-universe",
+      "title": "Early Universe",
+      "tagline": "Review observations of early galaxies and black holes that appear to have formed faster than theory permits.",
+      "details": "Review observations of early galaxies and black holes that appear to have formed faster than theory permits.",
+      "subtopics": [
+        "Early galaxy formation",
+        "First black holes",
+        "Reionisation",
+        "Next-generation observatories"
+      ]
+    },
+    {
+      "id": "gravitational-waves",
+      "title": "Gravitational Waves",
+      "tagline": "Explore gravitational-wave astronomy across frequencies, from pulsar timing arrays to ground detectors and LISA.",
+      "details": "Explore gravitational-wave astronomy across frequencies, from pulsar timing arrays to ground detectors and LISA.",
+      "subtopics": [
+        "Pulsar timing arrays",
+        "Ground-based detectors",
+        "LISA mission science",
+        "Multi-messenger astronomy"
+      ]
+    },
+    {
+      "id": "neutrino-physics",
+      "title": "Neutrino Physics",
+      "tagline": "Discuss experiments measuring neutrino masses, mixing and oscillations, and what they reveal about new physics.",
+      "details": "Discuss experiments measuring neutrino masses, mixing and oscillations, and what they reveal about new physics.",
+      "subtopics": [
+        "Neutrino mass measurements",
+        "Oscillation experiments",
+        "Neutrinoless double-beta decay",
+        "Astrophysical neutrinos"
+      ]
+    },
+    {
+      "id": "beyond-standard-model",
+      "title": "Beyond the Standard Model",
+      "tagline": "Examine precision measurements and searches that probe for physics beyond the Standard Model.",
+      "details": "Examine precision measurements and searches that probe for physics beyond the Standard Model.",
+      "subtopics": [
+        "Muon g−2 and precision tests",
+        "Dark matter searches",
+        "Electric dipole moments",
+        "Collider searches"
+      ]
+    },
+    {
+      "id": "fusion-hed-plasma",
+      "title": "Fusion & Plasma Physics",
+      "tagline": "Discuss the plasma physics behind fusion energy and high-energy-density science.",
+      "details": "Discuss the plasma physics behind fusion energy and high-energy-density science.",
+      "subtopics": [
+        "Magnetic confinement physics",
+        "Inertial confinement",
+        "Plasma instabilities",
+        "Laboratory astrophysics"
+      ]
+    },
+    {
+      "id": "high-field-magnets-accelerators",
+      "title": "Magnets & Accelerators",
+      "tagline": "Review high-temperature superconducting magnets, novel accelerators and the facilities they enable.",
+      "details": "Review high-temperature superconducting magnets, novel accelerators and the facilities they enable.",
+      "subtopics": [
+        "HTS magnet technology",
+        "Plasma wakefield acceleration",
+        "Future colliders",
+        "Light sources"
+      ]
+    },
+    {
+      "id": "machine-learning-physics",
+      "title": "ML for Physics",
+      "tagline": "Explore how machine learning is used to analyse data, accelerate simulation and discover new physical laws.",
+      "details": "Explore how machine learning is used to analyse data, accelerate simulation and discover new physical laws.",
+      "subtopics": [
+        "Data analysis and triggering",
+        "Surrogate simulation",
+        "Symbolic discovery",
+        "Physics-informed models"
+      ]
+    }
+  ]
+}

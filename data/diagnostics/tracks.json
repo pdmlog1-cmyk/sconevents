@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "foundation-models-pathology",
+      "title": "Foundation Models in Pathology",
+      "tagline": "Examine pathology foundation models trained on millions of slides and the new patterns they reveal.",
+      "details": "Examine pathology foundation models trained on millions of slides and the new patterns they reveal.",
+      "subtopics": [
+        "Self-supervised slide models",
+        "Biomarker prediction",
+        "Generalisation and bias",
+        "Clinical validation"
+      ]
+    },
+    {
+      "id": "digital-pathology-scale",
+      "title": "Digital Pathology at Scale",
+      "tagline": "Discuss what it takes to run digital pathology across a whole service—scanning, storage, validation and accreditation.",
+      "details": "Discuss what it takes to run digital pathology across a whole service—scanning, storage, validation and accreditation.",
+      "subtopics": [
+        "Scanner and storage infrastructure",
+        "Validation studies",
+        "Accreditation",
+        "Workflow redesign"
+      ]
+    },
+    {
+      "id": "multimodal-diagnostics",
+      "title": "Multimodal Diagnostics",
+      "tagline": "Explore integrated diagnosis that combines imaging, pathology and genomic data into a single answer.",
+      "details": "Explore integrated diagnosis that combines imaging, pathology and genomic data into a single answer.",
+      "subtopics": [
+        "Data integration",
+        "Multimodal AI models",
+        "Integrated reporting",
+        "Tumour boards"
+      ]
+    },
+    {
+      "id": "ai-radiology-reporting",
+      "title": "AI in Radiology",
+      "tagline": "Review assistive and autonomous AI in radiology reporting, its accuracy and how it changes the radiologist's role.",
+      "details": "Review assistive and autonomous AI in radiology reporting, its accuracy and how it changes the radiologist's role.",
+      "subtopics": [
+        "Triage and prioritisation",
+        "Autonomous normal reporting",
+        "Report generation",
+        "Safety and oversight"
+      ]
+    },
+    {
+      "id": "photon-counting-ct",
+      "title": "Photon-Counting CT",
+      "tagline": "Discuss photon-counting CT and other new imaging hardware that change what scans can resolve.",
+      "details": "Discuss photon-counting CT and other new imaging hardware that change what scans can resolve.",
+      "subtopics": [
+        "Spectral imaging",
+        "Dose reduction",
+        "Low-field and portable MRI",
+        "Clinical applications"
+      ]
+    },
+    {
+      "id": "total-body-pet",
+      "title": "Total-Body PET",
+      "tagline": "Explore total-body PET scanners and molecular imaging agents that see whole-body biology at once.",
+      "details": "Explore total-body PET scanners and molecular imaging agents that see whole-body biology at once.",
+      "subtopics": [
+        "Long axial field-of-view PET",
+        "Novel tracers",
+        "Dynamic imaging",
+        "Systemic disease"
+      ]
+    },
+    {
+      "id": "theranostics-imaging",
+      "title": "Theranostics",
+      "tagline": "Examine theranostic agents that image and treat disease with the same molecular target.",
+      "details": "Examine theranostic agents that image and treat disease with the same molecular target.",
+      "subtopics": [
+        "PSMA and SSTR theranostics",
+        "Dosimetry",
+        "Patient selection",
+        "Service delivery"
+      ]
+    },
+    {
+      "id": "opportunistic-screening-imaging",
+      "title": "Opportunistic Screening",
+      "tagline": "Discuss AI that finds additional disease—bone loss, coronary calcium, fatty liver—in scans taken for other reasons.",
+      "details": "Discuss AI that finds additional disease—bone loss, coronary calcium, fatty liver—in scans taken for other reasons.",
+      "subtopics": [
+        "Body composition analysis",
+        "Cardiovascular risk",
+        "Incidental findings",
+        "Pathways for follow-up"
+      ]
+    },
+    {
+      "id": "liquid-biopsy-clinical-lab",
+      "title": "Liquid Biopsy",
+      "tagline": "Review the implementation of liquid biopsy and cfDNA testing in routine clinical laboratory practice.",
+      "details": "Review the implementation of liquid biopsy and cfDNA testing in routine clinical laboratory practice.",
+      "subtopics": [
+        "Pre-analytical handling",
+        "Assay validation",
+        "Clinical reporting",
+        "Reimbursement"
+      ]
+    },
+    {
+      "id": "clinical-mass-spectrometry",
+      "title": "Clinical Mass Spectrometry",
+      "tagline": "Discuss mass spectrometry and metabolomics that bring high-specificity measurement into the clinical lab.",
+      "details": "Discuss mass spectrometry and metabolomics that bring high-specificity measurement into the clinical lab.",
+      "subtopics": [
+        "Targeted LC-MS/MS",
+        "Metabolomic signatures",
+        "Standardisation",
+        "Automation"
+      ]
+    },
+    {
+      "id": "total-laboratory-automation",
+      "title": "Lab Automation",
+      "tagline": "Examine total laboratory automation, robotics and middleware that increase capacity and consistency.",
+      "details": "Examine total laboratory automation, robotics and middleware that increase capacity and consistency.",
+      "subtopics": [
+        "Track-based automation",
+        "Sample-to-result robotics",
+        "Middleware and auto-verification",
+        "Lab design"
+      ]
+    },
+    {
+      "id": "rapid-infection-amr-diagnostics",
+      "title": "Rapid Infection Diagnostics",
+      "tagline": "Explore rapid tests that identify pathogens and resistance quickly enough to guide the first antibiotic choice.",
+      "details": "Explore rapid tests that identify pathogens and resistance quickly enough to guide the first antibiotic choice.",
+      "subtopics": [
+        "Rapid identification",
+        "Phenotypic susceptibility",
+        "Molecular resistance markers",
+        "Stewardship impact"
+      ]
+    },
+    {
+      "id": "point-of-care-testing",
+      "title": "Point-of-Care Testing",
+      "tagline": "Discuss point-of-care and home testing that move diagnostics closer to the patient.",
+      "details": "Discuss point-of-care and home testing that move diagnostics closer to the patient.",
+      "subtopics": [
+        "Near-patient platforms",
+        "Connectivity and quality control",
+        "Home testing",
+        "Clinical governance"
+      ]
+    },
+    {
+      "id": "diagnostic-workforce-crisis",
+      "title": "Workforce Crisis",
+      "tagline": "Address the shortage of pathologists and radiologists and the training and task-shifting models that respond to it.",
+      "details": "Address the shortage of pathologists and radiologists and the training and task-shifting models that respond to it.",
+      "subtopics": [
+        "Workforce planning",
+        "Advanced practitioner roles",
+        "Training pipelines",
+        "AI and capacity"
+      ]
+    },
+    {
+      "id": "diagnostic-error-quality",
+      "title": "Quality & Harmonisation",
+      "tagline": "Examine diagnostic error, external quality assessment and the harmonisation of results across laboratories.",
+      "details": "Examine diagnostic error, external quality assessment and the harmonisation of results across laboratories.",
+      "subtopics": [
+        "Error measurement",
+        "External quality assessment",
+        "Reference standards",
+        "Result harmonisation"
+      ]
+    },
+    {
+      "id": "affordable-diagnostics-lmic",
+      "title": "Affordable Diagnostics",
+      "tagline": "Discuss low-cost diagnostics and imaging designed for settings with limited infrastructure and staff.",
+      "details": "Discuss low-cost diagnostics and imaging designed for settings with limited infrastructure and staff.",
+      "subtopics": [
+        "Low-cost devices",
+        "Essential diagnostics lists",
+        "Tele-pathology and tele-radiology",
+        "Supply chains"
+      ]
+    }
+  ]
+}

@@ -637,7 +637,11 @@ export default function NeuroLanding({ conf, mainSiteUrl, theme, slug, logoName 
               Flexible options for every professional. Join in person or online and tailor
               your experience to your goals.
             </p>
-            <p className="gx-pass-note">Early-bird through <strong>{conf.early_bird_deadline}</strong>.</p>
+            <p className="gx-pass-note">
+              {conf.early_bird_deadline
+                ? <>Early-bird through <strong>{conf.early_bird_deadline}</strong>.</>
+                : <>Early-bird dates <strong>to be announced</strong>.</>}
+            </p>
           </Reveal>
 
           <Reveal className="gx-pass-cards">
@@ -685,6 +689,8 @@ export default function NeuroLanding({ conf, mainSiteUrl, theme, slug, logoName 
       </section>
 
       {/* ── Event journey ──────────────────────────────────────── */}
+      {/* Without dates yet (main site: "to be announced") the journey has no stops. */}
+      {journey.length > 0 && (
       <section className="gx-sec gx-journey">
         <div className="gx-sec-head">
           <div>
@@ -734,6 +740,7 @@ export default function NeuroLanding({ conf, mainSiteUrl, theme, slug, logoName 
           })}
         </Reveal>
       </section>
+      )}
 
       {/* ── Download & prepare ─────────────────────────────────── */}
       <section className="gx-sec gx-dl">
@@ -775,7 +782,7 @@ export default function NeuroLanding({ conf, mainSiteUrl, theme, slug, logoName 
             ['What should I bring to the conference?',
               'Bring a photo ID for check-in, your registration confirmation, and printed or digital copies of your poster or slides if you are presenting.'],
             ['What is the process for completing my registration?',
-              `Open the Register page on the main site, choose your participation mode and category, and submit the secure online form. Early-bird applies until ${conf.early_bird_deadline}.`],
+              `Open the Register page on the main site, choose your participation mode and category, and submit the secure online form.${conf.early_bird_deadline ? ` Early-bird applies until ${conf.early_bird_deadline}.` : ''}`],
             ['Is the hotel included in my registration fee?',
               'No — the hotel is a separate optional add-on. You can book at the negotiated rate inside the registration form once the venue is announced.'],
             ['Will the sessions be available online?',

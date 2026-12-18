@@ -15573,6 +15573,37 @@ textarea.is-invalid {
 .gx--pharmaceutical { --lockup-scale: 0.85; } /* 44px: Its wordmark runs half as wide again as the others (7:1); at 52px it pushes the header buttons off the bar (48px still overflows at 1280px), so it sits lower. */
 .gx--physicalmedicine { --lockup-scale: 1.2; } /* 62px: Its wordmark read small at the shared height. */
 .gx--surgery { --lockup-scale: 1.2; } /* 62px: Its wordmark read small at the shared height. */
+.gx--microbiology { --lockup-scale: 1.3; } /* 68px: the client lockup is nearly square-ish (2.3:1), so the name read small at 52px. */
+/* SCON 2027 series: footer in the main site's own deep navy instead of the shared maroon. */
+.gx--microbiology .lpb-foot { background: var(--ink-deep); }
+.gx--nephrology { --lockup-scale: 1.3; }
+.gx--nephrology .lpb-foot { background: var(--ink-deep); }
+.gx--reproductive { --lockup-scale: 1.3; }
+.gx--reproductive .lpb-foot { background: var(--ink-deep); }
+.gx--diagnostics { --lockup-scale: 1.3; }
+.gx--diagnostics .lpb-foot { background: var(--ink-deep); }
+.gx--plantscience { --lockup-scale: 1.3; }
+.gx--plantscience .lpb-foot { background: var(--ink-deep); }
+.gx--engineering { --lockup-scale: 1.3; }
+.gx--engineering .lpb-foot { background: var(--ink-deep); }
+.gx--physics { --lockup-scale: 1.3; }
+.gx--physics .lpb-foot { background: var(--ink-deep); }
+.gx--chemistry { --lockup-scale: 1.3; }
+.gx--chemistry .lpb-foot { background: var(--ink-deep); }
+.gx--nano { --lockup-scale: 1.3; }
+.gx--nano .lpb-foot { background: var(--ink-deep); }
+.gx--energy { --lockup-scale: 1.3; }
+.gx--energy .lpb-foot { background: var(--ink-deep); }
+.gx--earth { --lockup-scale: 1.3; }
+.gx--earth .lpb-foot { background: var(--ink-deep); }
+.gx--environment { --lockup-scale: 1.3; }
+.gx--environment .lpb-foot { background: var(--ink-deep); }
+.gx--veterinary { --lockup-scale: 1.3; }
+.gx--veterinary .lpb-foot { background: var(--ink-deep); }
+.gx--genomics { --lockup-scale: 1.3; }
+.gx--genomics .lpb-foot { background: var(--ink-deep); }
+.gx--oncology { --lockup-scale: 1.3; }
+.gx--oncology .lpb-foot { background: var(--ink-deep); }
 
 /* GCSA: the year in the conference's own blue. var(--accent) resolves to
    #2563eb for this conference, so it stays tied to the theme. */

@@ -1,0 +1,184 @@
+{
+  "tracks": [
+    {
+      "id": "powering-ai-data-centres",
+      "title": "Powering AI",
+      "tagline": "Examine the surge in electricity demand from data centres and how utilities, regulators and operators are planning to meet it.",
+      "details": "Examine the surge in electricity demand from data centres and how utilities, regulators and operators are planning to meet it.",
+      "subtopics": [
+        "Load forecasting",
+        "Nuclear and firm power contracts",
+        "On-site generation",
+        "Grid connection queues"
+      ]
+    },
+    {
+      "id": "grid-modernisation-flexibility",
+      "title": "Grid Modernisation",
+      "tagline": "Discuss transmission expansion, interconnection reform and the flexibility resources that keep a renewable-heavy grid stable.",
+      "details": "Discuss transmission expansion, interconnection reform and the flexibility resources that keep a renewable-heavy grid stable.",
+      "subtopics": [
+        "Transmission planning",
+        "Interconnection reform",
+        "Demand response",
+        "Grid-forming inverters"
+      ]
+    },
+    {
+      "id": "energy-access-just-transition",
+      "title": "Energy Access & Just Transition",
+      "tagline": "Address energy poverty, affordability and fair transitions for workers and communities that depend on fossil fuels.",
+      "details": "Address energy poverty, affordability and fair transitions for workers and communities that depend on fossil fuels.",
+      "subtopics": [
+        "Off-grid and mini-grid solutions",
+        "Energy affordability",
+        "Workforce transition",
+        "Financing access"
+      ]
+    },
+    {
+      "id": "solid-state-batteries",
+      "title": "Solid-State Batteries",
+      "tagline": "Review solid electrolytes, lithium-metal anodes and the manufacturing challenges between laboratory cells and production.",
+      "details": "Review solid electrolytes, lithium-metal anodes and the manufacturing challenges between laboratory cells and production.",
+      "subtopics": [
+        "Solid electrolytes",
+        "Lithium-metal anodes",
+        "Interface stability",
+        "Scale-up and manufacturing"
+      ]
+    },
+    {
+      "id": "sodium-ion-post-lithium",
+      "title": "Sodium-Ion & Post-Lithium",
+      "tagline": "Discuss sodium-ion and other post-lithium chemistries moving from research into commercial products.",
+      "details": "Discuss sodium-ion and other post-lithium chemistries moving from research into commercial products.",
+      "subtopics": [
+        "Sodium-ion cathodes and anodes",
+        "Cost and supply advantages",
+        "Lithium–sulfur and beyond",
+        "Commercial deployment"
+      ]
+    },
+    {
+      "id": "long-duration-storage",
+      "title": "Long-Duration Storage",
+      "tagline": "Examine flow batteries and thermal, mechanical and other storage technologies that shift energy over hours to seasons.",
+      "details": "Examine flow batteries and thermal, mechanical and other storage technologies that shift energy over hours to seasons.",
+      "subtopics": [
+        "Flow batteries",
+        "Thermal storage",
+        "Compressed air and gravity",
+        "Market design for storage"
+      ]
+    },
+    {
+      "id": "battery-recycling-critical-minerals",
+      "title": "Battery Recycling",
+      "tagline": "Discuss critical mineral supply, battery recycling and second-life use that close the loop on energy storage.",
+      "details": "Discuss critical mineral supply, battery recycling and second-life use that close the loop on energy storage.",
+      "subtopics": [
+        "Critical mineral supply chains",
+        "Hydrometallurgical recycling",
+        "Second-life batteries",
+        "Battery passports"
+      ]
+    },
+    {
+      "id": "perovskite-silicon-tandems",
+      "title": "Perovskite Tandems",
+      "tagline": "Review perovskite-silicon tandem cells, their record efficiencies and the stability work needed for commercial modules.",
+      "details": "Review perovskite-silicon tandem cells, their record efficiencies and the stability work needed for commercial modules.",
+      "subtopics": [
+        "Tandem cell architecture",
+        "Stability and durability",
+        "Scalable deposition",
+        "Field performance"
+      ]
+    },
+    {
+      "id": "offshore-wind",
+      "title": "Offshore Wind",
+      "tagline": "Discuss the cost pressures, supply chains and floating technologies shaping the next phase of offshore wind.",
+      "details": "Discuss the cost pressures, supply chains and floating technologies shaping the next phase of offshore wind.",
+      "subtopics": [
+        "Floating wind",
+        "Supply chain and ports",
+        "Cost reduction",
+        "Grid connection"
+      ]
+    },
+    {
+      "id": "small-modular-reactors",
+      "title": "Small Modular Reactors",
+      "tagline": "Examine small modular and advanced reactor designs, licensing and the economics of deploying them at scale.",
+      "details": "Examine small modular and advanced reactor designs, licensing and the economics of deploying them at scale.",
+      "subtopics": [
+        "Reactor designs",
+        "Licensing and regulation",
+        "Fuel supply",
+        "Deployment economics"
+      ]
+    },
+    {
+      "id": "fusion-energy",
+      "title": "Fusion Energy",
+      "tagline": "Review the private fusion companies building machines, the physics milestones ahead and the path to commercial power.",
+      "details": "Review the private fusion companies building machines, the physics milestones ahead and the path to commercial power.",
+      "subtopics": [
+        "Magnetic confinement",
+        "Inertial fusion",
+        "Materials and tritium",
+        "Commercialisation timelines"
+      ]
+    },
+    {
+      "id": "green-hydrogen",
+      "title": "Green Hydrogen",
+      "tagline": "Take an honest look at green hydrogen—electrolyser technology, cost, cancelled projects and the applications where it makes sense.",
+      "details": "Take an honest look at green hydrogen—electrolyser technology, cost, cancelled projects and the applications where it makes sense.",
+      "subtopics": [
+        "Electrolyser technology",
+        "Levelised cost",
+        "Offtake and infrastructure",
+        "Priority end uses"
+      ]
+    },
+    {
+      "id": "sustainable-aviation-fuel-efuels",
+      "title": "SAF & E-Fuels",
+      "tagline": "Discuss pathways to sustainable aviation fuel and synthetic e-fuels, from feedstocks to certification and scale-up.",
+      "details": "Discuss pathways to sustainable aviation fuel and synthetic e-fuels, from feedstocks to certification and scale-up.",
+      "subtopics": [
+        "Biogenic SAF pathways",
+        "Power-to-liquid e-fuels",
+        "Feedstock availability",
+        "Certification and mandates"
+      ]
+    },
+    {
+      "id": "industrial-decarbonisation",
+      "title": "Industrial Decarbonisation",
+      "tagline": "Examine routes to cut emissions from steel, cement and chemicals, including electrification, hydrogen and process change.",
+      "details": "Examine routes to cut emissions from steel, cement and chemicals, including electrification, hydrogen and process change.",
+      "subtopics": [
+        "Green steel",
+        "Low-carbon cement",
+        "Electrified heat",
+        "Process innovation"
+      ]
+    },
+    {
+      "id": "carbon-capture-power-industry",
+      "title": "Carbon Capture",
+      "tagline": "Review carbon capture for power plants and heavy industry, its costs and the transport and storage networks it requires.",
+      "details": "Review carbon capture for power plants and heavy industry, its costs and the transport and storage networks it requires.",
+      "subtopics": [
+        "Capture technologies",
+        "Cost and performance",
+        "CO₂ transport and storage",
+        "Policy incentives"
+      ]
+    }
+  ]
+}

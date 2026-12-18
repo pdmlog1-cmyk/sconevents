@@ -1,0 +1,208 @@
+{
+  "tracks": [
+    {
+      "id": "h5n1-dairy-cattle",
+      "title": "H5N1 in Dairy Cattle",
+      "tagline": "Examine the spread of H5N1 into dairy herds and other mammals, its transmission routes and the control measures farms and authorities need.",
+      "details": "Examine the spread of H5N1 into dairy herds and other mammals, its transmission routes and the control measures farms and authorities need.",
+      "subtopics": [
+        "Transmission in dairy herds",
+        "Milk and farm biosecurity",
+        "Surveillance and testing",
+        "Worker protection"
+      ]
+    },
+    {
+      "id": "zoonotic-spillover-surveillance",
+      "title": "Spillover Surveillance",
+      "tagline": "Discuss surveillance systems at the human–animal interface that detect spillover early and prevent pandemics at source.",
+      "details": "Discuss surveillance systems at the human–animal interface that detect spillover early and prevent pandemics at source.",
+      "subtopics": [
+        "Interface surveillance",
+        "Risk mapping",
+        "Early-warning networks",
+        "Prevention at source"
+      ]
+    },
+    {
+      "id": "transboundary-animal-disease",
+      "title": "Transboundary Disease",
+      "tagline": "Review the epidemiology and control of transboundary animal diseases that are reshaping livestock production and trade.",
+      "details": "Review the epidemiology and control of transboundary animal diseases that are reshaping livestock production and trade.",
+      "subtopics": [
+        "African swine fever control",
+        "Bluetongue and vector spread",
+        "Lumpy skin disease",
+        "Trade and movement controls"
+      ]
+    },
+    {
+      "id": "wildlife-health-biodiversity",
+      "title": "Wildlife Health",
+      "tagline": "Explore disease in wildlife populations, its effect on biodiversity and its role in the emergence of new pathogens.",
+      "details": "Explore disease in wildlife populations, its effect on biodiversity and its role in the emergence of new pathogens.",
+      "subtopics": [
+        "Wildlife disease surveillance",
+        "Conservation medicine",
+        "Habitat change and disease",
+        "Wildlife–livestock interface"
+      ]
+    },
+    {
+      "id": "antimicrobial-stewardship-food-animals",
+      "title": "Antimicrobial Stewardship",
+      "tagline": "Discuss strategies that reduce and refine antimicrobial use in livestock, poultry and aquaculture while protecting animal health.",
+      "details": "Discuss strategies that reduce and refine antimicrobial use in livestock, poultry and aquaculture while protecting animal health.",
+      "subtopics": [
+        "Usage monitoring",
+        "Prudent-use guidelines",
+        "Resistance surveillance",
+        "Farm-level interventions"
+      ]
+    },
+    {
+      "id": "vaccines-antibiotic-replacement",
+      "title": "Vaccines vs Antibiotics",
+      "tagline": "Examine how vaccination programmes can prevent bacterial disease and reduce the need for antibiotics in animal production.",
+      "details": "Examine how vaccination programmes can prevent bacterial disease and reduce the need for antibiotics in animal production.",
+      "subtopics": [
+        "Autogenous and novel vaccines",
+        "Mass vaccination delivery",
+        "Impact on antibiotic use",
+        "Economic evaluation"
+      ]
+    },
+    {
+      "id": "food-safety-veterinary-public-health",
+      "title": "Food Safety & Public Health",
+      "tagline": "Address foodborne pathogens, drug and chemical residues and the veterinary public health systems that keep the food chain safe.",
+      "details": "Address foodborne pathogens, drug and chemical residues and the veterinary public health systems that keep the food chain safe.",
+      "subtopics": [
+        "Foodborne pathogens",
+        "Residue monitoring",
+        "Meat and dairy inspection",
+        "Risk assessment"
+      ]
+    },
+    {
+      "id": "ai-point-of-care-diagnostics",
+      "title": "AI & Point-of-Care Diagnostics",
+      "tagline": "Discuss rapid diagnostic tests and AI interpretation that bring laboratory-grade answers to the clinic, farm and field.",
+      "details": "Discuss rapid diagnostic tests and AI interpretation that bring laboratory-grade answers to the clinic, farm and field.",
+      "subtopics": [
+        "Rapid diagnostic assays",
+        "AI image interpretation",
+        "Telemedicine",
+        "Field validation"
+      ]
+    },
+    {
+      "id": "precision-livestock-farming",
+      "title": "Precision Livestock Farming",
+      "tagline": "Explore sensors, wearables and data platforms that monitor herd health, behaviour and productivity in real time.",
+      "details": "Explore sensors, wearables and data platforms that monitor herd health, behaviour and productivity in real time.",
+      "subtopics": [
+        "Wearable sensors",
+        "Computer vision",
+        "Early disease detection",
+        "Data integration"
+      ]
+    },
+    {
+      "id": "enteric-methane-mitigation",
+      "title": "Methane Mitigation",
+      "tagline": "Review feed additives, breeding and management strategies that cut enteric methane and make livestock production climate-smart.",
+      "details": "Review feed additives, breeding and management strategies that cut enteric methane and make livestock production climate-smart.",
+      "subtopics": [
+        "Feed additives",
+        "Low-methane breeding",
+        "Emissions measurement",
+        "Climate-smart systems"
+      ]
+    },
+    {
+      "id": "livestock-genetics-nutrition",
+      "title": "Genetics & Nutrition",
+      "tagline": "Examine genomic selection, nutrition and production science that improve animal health, efficiency and resilience.",
+      "details": "Examine genomic selection, nutrition and production science that improve animal health, efficiency and resilience.",
+      "subtopics": [
+        "Genomic selection",
+        "Feed efficiency",
+        "Disease resistance",
+        "Production systems"
+      ]
+    },
+    {
+      "id": "aquaculture-health",
+      "title": "Aquaculture Health",
+      "tagline": "Discuss disease prevention, biosecurity and sustainability in fish and shellfish farming and wild fisheries.",
+      "details": "Discuss disease prevention, biosecurity and sustainability in fish and shellfish farming and wild fisheries.",
+      "subtopics": [
+        "Fish and shellfish diseases",
+        "Aquaculture biosecurity",
+        "Vaccination in aquaculture",
+        "Sustainable production"
+      ]
+    },
+    {
+      "id": "companion-animal-longevity",
+      "title": "Companion Animal Longevity",
+      "tagline": "Explore the biology of ageing in dogs and cats and the interventions being tested to extend healthy lifespan.",
+      "details": "Explore the biology of ageing in dogs and cats and the interventions being tested to extend healthy lifespan.",
+      "subtopics": [
+        "Ageing biology",
+        "Longevity trials",
+        "Chronic disease management",
+        "Healthy ageing nutrition"
+      ]
+    },
+    {
+      "id": "animal-welfare-cage-free",
+      "title": "Animal Welfare Science",
+      "tagline": "Discuss the science of animal welfare assessment and the practical transition to cage-free and higher-welfare systems.",
+      "details": "Discuss the science of animal welfare assessment and the practical transition to cage-free and higher-welfare systems.",
+      "subtopics": [
+        "Welfare assessment",
+        "Cage-free housing",
+        "Pain management",
+        "Policy and standards"
+      ]
+    },
+    {
+      "id": "equine-small-animal-clinical",
+      "title": "Equine & Small Animal Clinical",
+      "tagline": "Review new diagnostic, surgical and therapeutic advances in equine and small animal practice.",
+      "details": "Review new diagnostic, surgical and therapeutic advances in equine and small animal practice.",
+      "subtopics": [
+        "Advanced imaging",
+        "Surgical innovation",
+        "Veterinary oncology",
+        "Regenerative therapies"
+      ]
+    },
+    {
+      "id": "veterinary-workforce-education",
+      "title": "Workforce & Education",
+      "tagline": "Address workforce shortages, wellbeing and the education models that prepare the next generation of veterinarians.",
+      "details": "Address workforce shortages, wellbeing and the education models that prepare the next generation of veterinarians.",
+      "subtopics": [
+        "Workforce shortages",
+        "Wellbeing and burnout",
+        "Curriculum innovation",
+        "Rural and large-animal practice"
+      ]
+    },
+    {
+      "id": "one-health-governance",
+      "title": "One Health Governance",
+      "tagline": "Examine the policy frameworks and international cooperation that turn One Health from principle into practice.",
+      "details": "Examine the policy frameworks and international cooperation that turn One Health from principle into practice.",
+      "subtopics": [
+        "Quadripartite joint plan",
+        "National One Health strategies",
+        "Cross-sector data sharing",
+        "Financing One Health"
+      ]
+    }
+  ]
+}

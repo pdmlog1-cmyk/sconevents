@@ -1,0 +1,184 @@
+{
+  "tracks": [
+    {
+      "id": "antimicrobial-resistance",
+      "title": "Antimicrobial Resistance",
+      "tagline": "Examine the mechanisms, transmission and clinical burden of drug-resistant infections, and the stewardship strategies that slow their spread.",
+      "details": "Examine the mechanisms, transmission and clinical burden of drug-resistant infections, and the stewardship strategies that slow their spread.",
+      "subtopics": [
+        "Resistance mechanisms",
+        "One Health transmission",
+        "Antimicrobial stewardship",
+        "Clinical burden and outcomes"
+      ]
+    },
+    {
+      "id": "bacteriophage-therapy",
+      "title": "Bacteriophage Therapy",
+      "tagline": "Explore phage therapy, lysins, antimicrobial peptides and other alternatives moving from compassionate use toward controlled clinical trials.",
+      "details": "Explore phage therapy, lysins, antimicrobial peptides and other alternatives moving from compassionate use toward controlled clinical trials.",
+      "subtopics": [
+        "Phage isolation and engineering",
+        "Lysins and antimicrobial peptides",
+        "Regulatory pathways",
+        "Clinical case series"
+      ]
+    },
+    {
+      "id": "ai-antibiotic-antiviral-discovery",
+      "title": "AI-Driven Drug Discovery",
+      "tagline": "Discuss machine-learning models that screen chemical space, predict activity and design new antibiotic and antiviral candidates.",
+      "details": "Discuss machine-learning models that screen chemical space, predict activity and design new antibiotic and antiviral candidates.",
+      "subtopics": [
+        "Generative molecular design",
+        "Activity and toxicity prediction",
+        "Novel target identification",
+        "Experimental validation"
+      ]
+    },
+    {
+      "id": "mrna-sarna-vaccine-platforms",
+      "title": "mRNA & saRNA Vaccines",
+      "tagline": "Review advances in mRNA and self-amplifying RNA design, lipid nanoparticle delivery and the manufacturing that enables rapid response.",
+      "details": "Review advances in mRNA and self-amplifying RNA design, lipid nanoparticle delivery and the manufacturing that enables rapid response.",
+      "subtopics": [
+        "Construct and sequence design",
+        "Lipid nanoparticle delivery",
+        "Thermostability and manufacturing",
+        "Clinical immunogenicity"
+      ]
+    },
+    {
+      "id": "universal-pan-variant-vaccines",
+      "title": "Universal Vaccines",
+      "tagline": "Examine structure-guided antigen design and conserved-epitope strategies aimed at broad, durable protection across variants and strains.",
+      "details": "Examine structure-guided antigen design and conserved-epitope strategies aimed at broad, durable protection across variants and strains.",
+      "subtopics": [
+        "Conserved epitope targeting",
+        "Structure-based immunogen design",
+        "Broadly neutralising antibodies",
+        "Universal influenza and coronavirus vaccines"
+      ]
+    },
+    {
+      "id": "mucosal-needle-free-immunisation",
+      "title": "Mucosal & Needle-Free",
+      "tagline": "Discuss vaccines that induce protection at the point of entry, and the delivery technologies that remove the needle from immunisation.",
+      "details": "Discuss vaccines that induce protection at the point of entry, and the delivery technologies that remove the needle from immunisation.",
+      "subtopics": [
+        "Mucosal immunity",
+        "Intranasal and oral vaccines",
+        "Microneedle patches",
+        "Transmission-blocking protection"
+      ]
+    },
+    {
+      "id": "disease-x-100-days-mission",
+      "title": "Disease X & 100 Days Mission",
+      "tagline": "Explore prototype-pathogen research, platform readiness and the policy frameworks needed to deliver countermeasures within 100 days.",
+      "details": "Explore prototype-pathogen research, platform readiness and the policy frameworks needed to deliver countermeasures within 100 days.",
+      "subtopics": [
+        "Prototype pathogen libraries",
+        "Platform trial readiness",
+        "Countermeasure manufacturing",
+        "Global coordination"
+      ]
+    },
+    {
+      "id": "h5n1-zoonotic-spillover",
+      "title": "H5N1 & Zoonotic Spillover",
+      "tagline": "Assess the spread of avian influenza into mammals, the drivers of spillover and the surveillance needed at the human–animal interface.",
+      "details": "Assess the spread of avian influenza into mammals, the drivers of spillover and the surveillance needed at the human–animal interface.",
+      "subtopics": [
+        "Mammalian adaptation",
+        "Livestock and wildlife surveillance",
+        "Spillover risk modelling",
+        "One Health response"
+      ]
+    },
+    {
+      "id": "climate-vector-borne-disease",
+      "title": "Climate & Vector-Borne Disease",
+      "tagline": "Examine how warming, rainfall and land use are redrawing the range of mosquitoes, ticks and the diseases they carry.",
+      "details": "Examine how warming, rainfall and land use are redrawing the range of mosquitoes, ticks and the diseases they carry.",
+      "subtopics": [
+        "Dengue, Zika and chikungunya",
+        "Tick-borne disease",
+        "Climate–disease modelling",
+        "Vector control innovation"
+      ]
+    },
+    {
+      "id": "wastewater-genomic-surveillance",
+      "title": "Wastewater & Genomic Surveillance",
+      "tagline": "Discuss wastewater monitoring, pathogen sequencing and data-sharing networks that detect outbreaks earlier and track variants in real time.",
+      "details": "Discuss wastewater monitoring, pathogen sequencing and data-sharing networks that detect outbreaks earlier and track variants in real time.",
+      "subtopics": [
+        "Wastewater epidemiology",
+        "Pathogen genomics",
+        "Real-time data platforms",
+        "Early-warning systems"
+      ]
+    },
+    {
+      "id": "microbiome-live-biotherapeutics",
+      "title": "Microbiome as Medicine",
+      "tagline": "Explore the microbiome as a therapeutic target, from faecal microbiota transplantation to defined consortia and engineered live biotherapeutics.",
+      "details": "Explore the microbiome as a therapeutic target, from faecal microbiota transplantation to defined consortia and engineered live biotherapeutics.",
+      "subtopics": [
+        "Microbiota transplantation",
+        "Defined bacterial consortia",
+        "Colonisation resistance",
+        "Host–microbe interactions"
+      ]
+    },
+    {
+      "id": "fungal-pathogens-candida-auris",
+      "title": "Fungal Pathogens",
+      "tagline": "Address emerging and drug-resistant fungal infections, including Candida auris, and the diagnostics and antifungals needed to meet them.",
+      "details": "Address emerging and drug-resistant fungal infections, including Candida auris, and the diagnostics and antifungals needed to meet them.",
+      "subtopics": [
+        "Candida auris outbreaks",
+        "Antifungal resistance",
+        "Fungal diagnostics",
+        "New antifungal agents"
+      ]
+    },
+    {
+      "id": "tuberculosis-malaria",
+      "title": "TB & Malaria",
+      "tagline": "Review progress and setbacks against tuberculosis and malaria, from new regimens and vaccines to drug resistance and elimination strategies.",
+      "details": "Review progress and setbacks against tuberculosis and malaria, from new regimens and vaccines to drug resistance and elimination strategies.",
+      "subtopics": [
+        "Drug-resistant tuberculosis",
+        "Malaria vaccines",
+        "Diagnostics in low-resource settings",
+        "Elimination strategies"
+      ]
+    },
+    {
+      "id": "long-covid-post-acute-syndromes",
+      "title": "Long COVID",
+      "tagline": "Examine the biology, diagnosis and management of persistent symptoms that follow COVID-19 and other acute infections.",
+      "details": "Examine the biology, diagnosis and management of persistent symptoms that follow COVID-19 and other acute infections.",
+      "subtopics": [
+        "Viral persistence",
+        "Immune dysregulation",
+        "Clinical phenotyping",
+        "Treatment trials"
+      ]
+    },
+    {
+      "id": "vaccine-equity-public-trust",
+      "title": "Vaccine Equity & Trust",
+      "tagline": "Discuss equitable access to vaccines, the drivers of hesitancy and the communication strategies that build lasting public trust.",
+      "details": "Discuss equitable access to vaccines, the drivers of hesitancy and the communication strategies that build lasting public trust.",
+      "subtopics": [
+        "Global access and supply",
+        "Hesitancy research",
+        "Risk communication",
+        "Regional manufacturing"
+      ]
+    }
+  ]
+}

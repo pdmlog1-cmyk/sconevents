@@ -1,0 +1,121 @@
+{
+  "name": "World Congress on Nephrology, Urology & Kidney Transplantation",
+  "short": "SCON Nephro 2027",
+  "initials": "SCON",
+  "year_suffix": "27",
+  "tagline": "World Congress on Nephrology, Urology & Kidney Transplantation",
+  "edition": "World Congress · Hybrid",
+  "volume": "Vol. I",
+  "issue": "No. 1",
+  "dateline": "DECEMBER 6–7, 2027",
+  "discipline": "Nephrology",
+  "email": "abc@gmail.com",
+  "phone": "+1 775 243 6888",
+  "base": "",
+  "hcaptcha_sitekey": "e3021954-d6b0-4d1a-b36c-c5e2d3062916",
+  "logo_image": "/logos/nephrology.svg",
+  "theme_primary": "Beyond Dialysis — New Drugs, New Organs, New Hope",
+  "theme_pillars": [
+    "New Drugs",
+    "New Organs",
+    "New Hope"
+  ],
+  "theme_blurb": "Beyond Dialysis — New Drugs, New Organs, New Hope.",
+  "hero_title_lead": "World Congress on",
+  "hero_title_main": "Nephrology, Urology & Kidney Transplantation",
+  "hero_title_year": "2027",
+  "hero_subtitle": "Two focused days in London for nephrologists, urologists, transplant surgeons and kidney researchers — in person and online.",
+  "hero_image": "/assets/images/hero-nephrology-speaker.webp",
+  "landing_style": "v2",
+  "landing_nav": [
+    {
+      "label": "Sessions",
+      "href": "/sessions"
+    },
+    {
+      "label": "Past Conferences",
+      "href": "/conferences-gallery"
+    },
+    {
+      "label": "Speakers",
+      "href": "/speakers"
+    },
+    {
+      "label": "Info",
+      "items": [
+        {
+          "label": "Sponsor / Exhibitor",
+          "href": "/sponsor-exhibitor"
+        },
+        {
+          "label": "Guidelines",
+          "href": "/guidelines"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faqs"
+        }
+      ]
+    },
+    {
+      "label": "Venue",
+      "href": "/venue"
+    }
+  ],
+  "landing_nav_abstract": true,
+  "main_site_top_strip": false,
+  "hero_banner": "/assets/images/hero-nephrology-speaker.webp",
+  "hero_focus": "50% 45%",
+  "hero_zoom": false,
+  "cta_banner": "/assets/legacy/audience3.jpg",
+  "why_photo": "/assets/legacy/poster2.jpg",
+  "why_shots": [
+    "/assets/legacy/panel.jpg",
+    "/assets/legacy/discussion.jpg",
+    "/assets/legacy/audience2.jpg",
+    "/assets/legacy/posterview.jpg"
+  ],
+  "dates": "December 6-7, 2027",
+  "dates_short": "Dec 2027",
+  "start_date_iso": "2027-12-06T09:00:00",
+  "city": "London",
+  "country": "United Kingdom",
+  "venue": "",
+  "venue_tagline": "",
+  "venue_desc": "",
+  "venue_image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=1200&q=80",
+  "abstract_deadline": "",
+  "early_bird_deadline": "",
+  "about_eyebrow": "Welcome Message",
+  "about_heading": "Beyond Dialysis.",
+  "about_lead": "SCON Nephrology 2027 convenes nephrologists, urologists, transplant surgeons and physicians, dialysis specialists, renal pathologists and kidney researchers.",
+  "about_body": "Nephrology spent decades with few genuinely new treatments. That has reversed completely. A class of drugs developed for diabetes turned out to protect kidneys, and IgA nephropathy, long managed by watching, now has a pipeline of approved therapies.",
+  "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
+  "stats": [
+    [
+      "02",
+      "Days"
+    ],
+    [
+      "17",
+      "Topics"
+    ],
+    [
+      "Hybrid",
+      "Format"
+    ],
+    [
+      "04",
+      "Tracks"
+    ]
+  ],
+  "social": {
+    "twitter": "https://x.com/sconconferences",
+    "linkedin": "https://www.linkedin.com/company/scon-scientific-conferences/",
+    "facebook": "https://www.facebook.com/profile.php?id=61593661671764",
+    "youtube": "https://www.youtube.com/@SCONCONFERENCES-Videos",
+    "instagram": "https://www.instagram.com/sconconferences/"
+  },
+  "logo_lockup": "/logos/lockup/nephrology.svg",
+  "footer_logo_lockup": "/logos/lockup/nephrology-footer.svg"
+}

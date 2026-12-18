@@ -389,6 +389,10 @@
 .sh .sh-tl-card:hover .sh-tl-go { background: var(--c-accent); transform: translateX(3px); }
 .sh-tl-month ul.is-crowded .sh-tl-go { display: none; }
 .sh-tl-month ul.is-crowded .sh-tl-card img { width: 72px; height: 72px; }
+/* a month with more than four congresses (Dec 2027 has eight): two rows of four, not one squeezed row */
+@media (min-width: 1101px) {
+    .sh-tl-month ul.is-wrapped { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 .sh-tl-flag {
     position: absolute; top: -9px; right: 14px;
     padding: 3px 10px; border-radius: 999px;

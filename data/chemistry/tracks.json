@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "self-driving-laboratories",
+      "title": "Self-Driving Labs",
+      "tagline": "Examine closed-loop laboratories that design, execute and interpret their own experiments, and what they mean for discovery speed.",
+      "details": "Examine closed-loop laboratories that design, execute and interpret their own experiments, and what they mean for discovery speed.",
+      "subtopics": [
+        "Robotic synthesis platforms",
+        "Closed-loop optimisation",
+        "Data infrastructure",
+        "Human–machine collaboration"
+      ]
+    },
+    {
+      "id": "ai-retrosynthesis",
+      "title": "AI Retrosynthesis",
+      "tagline": "Discuss machine-learning tools that plan synthetic routes and predict reaction outcomes, conditions and yields.",
+      "details": "Discuss machine-learning tools that plan synthetic routes and predict reaction outcomes, conditions and yields.",
+      "subtopics": [
+        "Route planning",
+        "Reaction outcome prediction",
+        "Condition recommendation",
+        "Benchmarking and data quality"
+      ]
+    },
+    {
+      "id": "generative-molecular-design",
+      "title": "Generative Molecular Design",
+      "tagline": "Explore generative models that propose new molecules with targeted properties, and how those designs are validated in the lab.",
+      "details": "Explore generative models that propose new molecules with targeted properties, and how those designs are validated in the lab.",
+      "subtopics": [
+        "Property-guided generation",
+        "Synthesisability",
+        "Multi-objective optimisation",
+        "Experimental validation"
+      ]
+    },
+    {
+      "id": "quantum-computing-chemistry",
+      "title": "Quantum Chemistry Computing",
+      "tagline": "Review quantum algorithms and hardware for simulating molecules and reactions beyond the reach of classical computers.",
+      "details": "Review quantum algorithms and hardware for simulating molecules and reactions beyond the reach of classical computers.",
+      "subtopics": [
+        "Quantum algorithms",
+        "Error mitigation",
+        "Hybrid quantum–classical methods",
+        "Near-term applications"
+      ]
+    },
+    {
+      "id": "electrosynthesis",
+      "title": "Electrosynthesis",
+      "tagline": "Discuss electrochemical synthesis and the electrification of chemical manufacturing powered by renewable electricity.",
+      "details": "Discuss electrochemical synthesis and the electrification of chemical manufacturing powered by renewable electricity.",
+      "subtopics": [
+        "Electrode and cell design",
+        "Selective transformations",
+        "Scale-up",
+        "Renewable integration"
+      ]
+    },
+    {
+      "id": "photocatalysis",
+      "title": "Photocatalysis",
+      "tagline": "Explore photoredox, energy-transfer and other light-driven methods that unlock new and milder reactions.",
+      "details": "Explore photoredox, energy-transfer and other light-driven methods that unlock new and milder reactions.",
+      "subtopics": [
+        "Photoredox catalysis",
+        "Energy transfer",
+        "Photoreactor engineering",
+        "Solar-driven synthesis"
+      ]
+    },
+    {
+      "id": "single-atom-catalysis",
+      "title": "Single-Atom Catalysis",
+      "tagline": "Review single-atom and atomically precise catalysts, their characterisation and their performance in demanding reactions.",
+      "details": "Review single-atom and atomically precise catalysts, their characterisation and their performance in demanding reactions.",
+      "subtopics": [
+        "Catalyst synthesis",
+        "Active-site characterisation",
+        "Stability and selectivity",
+        "Industrial applications"
+      ]
+    },
+    {
+      "id": "biocatalysis-enzyme-engineering",
+      "title": "Biocatalysis",
+      "tagline": "Discuss engineered enzymes that perform selective chemistry, including reactions nature never evolved to catalyse.",
+      "details": "Discuss engineered enzymes that perform selective chemistry, including reactions nature never evolved to catalyse.",
+      "subtopics": [
+        "Directed evolution",
+        "New-to-nature reactions",
+        "Cascade biocatalysis",
+        "Process integration"
+      ]
+    },
+    {
+      "id": "mechanochemistry",
+      "title": "Mechanochemistry",
+      "tagline": "Examine ball-milling and other mechanochemical methods that run reactions with little or no solvent.",
+      "details": "Examine ball-milling and other mechanochemical methods that run reactions with little or no solvent.",
+      "subtopics": [
+        "Ball-milling synthesis",
+        "Reaction mechanisms",
+        "Scale-up",
+        "Solvent-free materials"
+      ]
+    },
+    {
+      "id": "flow-chemistry",
+      "title": "Flow Chemistry",
+      "tagline": "Discuss continuous-flow methods that make chemistry safer, more efficient and easier to scale.",
+      "details": "Discuss continuous-flow methods that make chemistry safer, more efficient and easier to scale.",
+      "subtopics": [
+        "Reactor design",
+        "Process intensification",
+        "In-line analysis",
+        "Pharmaceutical manufacturing"
+      ]
+    },
+    {
+      "id": "green-solvents-process",
+      "title": "Green Solvents",
+      "tagline": "Review greener solvents, metrics and process design that cut the environmental footprint of chemical manufacturing.",
+      "details": "Review greener solvents, metrics and process design that cut the environmental footprint of chemical manufacturing.",
+      "subtopics": [
+        "Solvent selection",
+        "Green chemistry metrics",
+        "Life-cycle assessment",
+        "Process optimisation"
+      ]
+    },
+    {
+      "id": "plastic-upcycling-recycling",
+      "title": "Plastic Upcycling",
+      "tagline": "Explore chemical recycling and upcycling routes that turn plastic waste back into monomers and valuable products.",
+      "details": "Explore chemical recycling and upcycling routes that turn plastic waste back into monomers and valuable products.",
+      "subtopics": [
+        "Depolymerisation",
+        "Catalytic upcycling",
+        "Mixed-plastic streams",
+        "Circular polymer design"
+      ]
+    },
+    {
+      "id": "co2-utilisation",
+      "title": "CO₂ Utilisation",
+      "tagline": "Discuss catalytic routes that convert carbon dioxide into fuels, chemicals and materials.",
+      "details": "Discuss catalytic routes that convert carbon dioxide into fuels, chemicals and materials.",
+      "subtopics": [
+        "CO₂ reduction catalysis",
+        "Carbon-to-chemicals routes",
+        "Integrated capture and conversion",
+        "Techno-economics"
+      ]
+    },
+    {
+      "id": "mofs-cofs",
+      "title": "MOFs & COFs",
+      "tagline": "Review the design and application of metal-organic and covalent organic frameworks for separation, storage and catalysis.",
+      "details": "Review the design and application of metal-organic and covalent organic frameworks for separation, storage and catalysis.",
+      "subtopics": [
+        "Framework design",
+        "Gas capture and separation",
+        "Water harvesting",
+        "Framework catalysis"
+      ]
+    },
+    {
+      "id": "molecular-glues-protacs",
+      "title": "Molecular Glues & PROTACs",
+      "tagline": "Discuss chemical tools that redirect cellular machinery, from targeted protein degraders to molecular glues.",
+      "details": "Discuss chemical tools that redirect cellular machinery, from targeted protein degraders to molecular glues.",
+      "subtopics": [
+        "Degrader design",
+        "Ternary complex chemistry",
+        "Chemical probes",
+        "Therapeutic translation"
+      ]
+    },
+    {
+      "id": "analytical-mass-spec-spectroscopy",
+      "title": "Analytical Frontiers",
+      "tagline": "Explore advances in mass spectrometry, spectroscopy and imaging that reveal molecular structure and behaviour.",
+      "details": "Explore advances in mass spectrometry, spectroscopy and imaging that reveal molecular structure and behaviour.",
+      "subtopics": [
+        "High-resolution mass spectrometry",
+        "Advanced NMR",
+        "Vibrational spectroscopy",
+        "Chemical imaging"
+      ]
+    }
+  ]
+}

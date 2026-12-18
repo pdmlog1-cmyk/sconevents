@@ -1,0 +1,208 @@
+{
+  "tracks": [
+    {
+      "id": "sglt2-finerenone-ckd",
+      "title": "SGLT2 & Finerenone",
+      "tagline": "Review SGLT2 inhibitors, non-steroidal MRAs and combination therapy that slow chronic kidney disease progression.",
+      "details": "Review SGLT2 inhibitors, non-steroidal MRAs and combination therapy that slow chronic kidney disease progression.",
+      "subtopics": [
+        "SGLT2 inhibitor outcomes",
+        "Finerenone and MRAs",
+        "Combination strategies",
+        "Implementation gaps"
+      ]
+    },
+    {
+      "id": "glp1-kidney-disease",
+      "title": "GLP-1 in Kidney Disease",
+      "tagline": "Discuss the kidney outcomes of GLP-1 receptor agonists and their place alongside other kidney-protective drugs.",
+      "details": "Discuss the kidney outcomes of GLP-1 receptor agonists and their place alongside other kidney-protective drugs.",
+      "subtopics": [
+        "Kidney outcome trials",
+        "Obesity and CKD",
+        "Mechanisms of protection",
+        "Use in dialysis and transplant"
+      ]
+    },
+    {
+      "id": "apol1-precision-nephrology",
+      "title": "APOL1 & Precision Nephrology",
+      "tagline": "Examine APOL1-mediated kidney disease and the genetic subtypes now being matched to targeted therapies.",
+      "details": "Examine APOL1-mediated kidney disease and the genetic subtypes now being matched to targeted therapies.",
+      "subtopics": [
+        "APOL1 biology",
+        "Targeted inhibitors",
+        "Genetic testing in nephrology",
+        "Monogenic kidney disease"
+      ]
+    },
+    {
+      "id": "iga-nephropathy",
+      "title": "IgA Nephropathy",
+      "tagline": "Review the new therapies for IgA nephropathy, from targeted-release steroids to endothelin and complement blockers.",
+      "details": "Review the new therapies for IgA nephropathy, from targeted-release steroids to endothelin and complement blockers.",
+      "subtopics": [
+        "Pathogenesis",
+        "Endothelin and complement blockade",
+        "B-cell and APRIL targeting",
+        "Trial endpoints"
+      ]
+    },
+    {
+      "id": "complement-c3-glomerulopathy",
+      "title": "Complement & C3G",
+      "tagline": "Discuss complement-mediated kidney diseases, including C3 glomerulopathy and atypical HUS, and their new treatments.",
+      "details": "Discuss complement-mediated kidney diseases, including C3 glomerulopathy and atypical HUS, and their new treatments.",
+      "subtopics": [
+        "Complement genetics",
+        "C3 glomerulopathy",
+        "Atypical HUS",
+        "Complement inhibitors"
+      ]
+    },
+    {
+      "id": "acute-kidney-injury",
+      "title": "Acute Kidney Injury",
+      "tagline": "Examine biomarkers, risk prediction and prevention strategies for acute kidney injury in hospitals.",
+      "details": "Examine biomarkers, risk prediction and prevention strategies for acute kidney injury in hospitals.",
+      "subtopics": [
+        "Novel biomarkers",
+        "Electronic alerts",
+        "Perioperative prevention",
+        "Recovery and follow-up"
+      ]
+    },
+    {
+      "id": "ckdu-heat-climate",
+      "title": "CKDu & Climate",
+      "tagline": "Explore chronic kidney disease of unknown cause, heat stress and the kidney health consequences of a warming climate.",
+      "details": "Explore chronic kidney disease of unknown cause, heat stress and the kidney health consequences of a warming climate.",
+      "subtopics": [
+        "Mesoamerican nephropathy",
+        "Occupational heat stress",
+        "Environmental exposures",
+        "Prevention"
+      ]
+    },
+    {
+      "id": "xenotransplantation-pig-kidneys",
+      "title": "Xenotransplantation",
+      "tagline": "Review the first gene-edited pig kidney transplants in living patients and what it will take to make them routine.",
+      "details": "Review the first gene-edited pig kidney transplants in living patients and what it will take to make them routine.",
+      "subtopics": [
+        "Gene-editing strategies",
+        "Clinical outcomes",
+        "Immunosuppression",
+        "Ethics and regulation"
+      ]
+    },
+    {
+      "id": "home-dialysis-wearable-kidney",
+      "title": "Home & Wearable Dialysis",
+      "tagline": "Discuss home dialysis, incremental dialysis and progress toward wearable and implantable artificial kidneys.",
+      "details": "Discuss home dialysis, incremental dialysis and progress toward wearable and implantable artificial kidneys.",
+      "subtopics": [
+        "Home haemodialysis",
+        "Peritoneal dialysis",
+        "Wearable devices",
+        "Patient experience"
+      ]
+    },
+    {
+      "id": "kidney-organoids-bioengineering",
+      "title": "Kidney Organoids",
+      "tagline": "Explore kidney organoids and bioengineering approaches to model disease and build replacement tissue.",
+      "details": "Explore kidney organoids and bioengineering approaches to model disease and build replacement tissue.",
+      "subtopics": [
+        "Organoid differentiation",
+        "Disease modelling",
+        "Vascularisation",
+        "Regenerative strategies"
+      ]
+    },
+    {
+      "id": "organ-perfusion-preservation",
+      "title": "Organ Perfusion",
+      "tagline": "Discuss machine perfusion and preservation technologies that extend and assess donor kidneys before transplant.",
+      "details": "Discuss machine perfusion and preservation technologies that extend and assess donor kidneys before transplant.",
+      "subtopics": [
+        "Normothermic perfusion",
+        "Hypothermic machine perfusion",
+        "Organ assessment",
+        "Donor pool expansion"
+      ]
+    },
+    {
+      "id": "transplant-tolerance",
+      "title": "Transplant Tolerance",
+      "tagline": "Examine tolerance induction and strategies to reduce lifelong immunosuppression after kidney transplantation.",
+      "details": "Examine tolerance induction and strategies to reduce lifelong immunosuppression after kidney transplantation.",
+      "subtopics": [
+        "Tolerance protocols",
+        "Regulatory T cells",
+        "Drug minimisation",
+        "Long-term outcomes"
+      ]
+    },
+    {
+      "id": "donor-derived-cfdna",
+      "title": "Donor-Derived cfDNA",
+      "tagline": "Review donor-derived cell-free DNA and other non-invasive tools for detecting graft injury and rejection.",
+      "details": "Review donor-derived cell-free DNA and other non-invasive tools for detecting graft injury and rejection.",
+      "subtopics": [
+        "dd-cfDNA assays",
+        "Rejection detection",
+        "Surveillance protocols",
+        "Biopsy reduction"
+      ]
+    },
+    {
+      "id": "transplant-equity-egfr",
+      "title": "Transplant Equity",
+      "tagline": "Address inequities in access to transplantation and the move to race-free kidney function equations.",
+      "details": "Address inequities in access to transplantation and the move to race-free kidney function equations.",
+      "subtopics": [
+        "Race-free eGFR",
+        "Waitlist disparities",
+        "Living donation",
+        "Policy reform"
+      ]
+    },
+    {
+      "id": "psma-theranostics-urologic-oncology",
+      "title": "PSMA & Urologic Oncology",
+      "tagline": "Discuss PSMA imaging and radioligand therapy alongside advances in prostate, kidney and urothelial cancer care.",
+      "details": "Discuss PSMA imaging and radioligand therapy alongside advances in prostate, kidney and urothelial cancer care.",
+      "subtopics": [
+        "PSMA PET imaging",
+        "Radioligand therapy",
+        "Prostate cancer management",
+        "Kidney cancer"
+      ]
+    },
+    {
+      "id": "bladder-cancer-stones-benign",
+      "title": "Bladder, Stones & Benign",
+      "tagline": "Review bladder cancer treatment, kidney stone management and advances in benign urological conditions.",
+      "details": "Review bladder cancer treatment, kidney stone management and advances in benign urological conditions.",
+      "subtopics": [
+        "Bladder cancer therapy",
+        "Endourology for stones",
+        "BPH treatments",
+        "Functional urology"
+      ]
+    },
+    {
+      "id": "uti-antimicrobial-resistance",
+      "title": "UTI & AMR",
+      "tagline": "Examine urinary tract infection, rising resistance and the diagnostics and stewardship that respond to it.",
+      "details": "Examine urinary tract infection, rising resistance and the diagnostics and stewardship that respond to it.",
+      "subtopics": [
+        "Recurrent UTI",
+        "Resistant uropathogens",
+        "Rapid diagnostics",
+        "Non-antibiotic prevention"
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import './home.css';
 
 export const metadata = {
   title: 'SCON Events · 2027 Scientific Congresses',
-  description: 'Ten scientific congresses across Barcelona, Prague and Singapore in 2027 — addiction medicine, biotechnology, cardiology, food science, gastroenterology, neurology, obesity, pharmaceutical sciences, physical medicine and surgery.',
+  description: 'Twenty-five scientific congresses across Barcelona, Prague, Singapore and London in 2027 — from addiction medicine, cardiology and neurology to microbiology, oncology, genomics, nanotechnology, energy and environmental science.',
 };
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -84,6 +84,11 @@ const PHOTO_FOCUS: Record<string, string> = {
   pharmaceutical: '80% 55%',
   physicalmedicine: '74% 60%',
   surgery: '86% 35%',
+  /* SCON 2027 congresses: speaker photo on the right of the banner */
+  microbiology: '72% 40%', oncology: '72% 40%', genomics: '72% 40%', veterinary: '72% 40%',
+  environment: '72% 40%', earth: '72% 40%', energy: '72% 40%', nano: '72% 40%',
+  chemistry: '72% 40%', physics: '72% 40%', engineering: '72% 40%', plantscience: '72% 40%',
+  diagnostics: '72% 40%', reproductive: '72% 40%', nephrology: '72% 40%',
 };
 
 /* The hero's photos: SCON's own past congresses, in public/assets/legacy.
@@ -249,9 +254,13 @@ export default async function HomePage() {
                     <Link href={`/${c.slug}`} className="sh-btn sh-btn-card">
                       View congress <i className="fas fa-arrow-right" aria-hidden />
                     </Link>
-                    <a href={c.mainSite} className="sh-card-site" target="_blank" rel="noopener noreferrer">
-                      Main site <i className="fas fa-arrow-up-right-from-square" aria-hidden />
-                    </a>
+                    {/* SCON 2027 congresses have no live domain yet: their main site is a
+                        localhost preview, so the link shows on the local dev server only */}
+                    {(!c.mainSite.startsWith('http://localhost') || process.env.NODE_ENV === 'development') && (
+                      <a href={c.mainSite} className="sh-card-site" target="_blank" rel="noopener noreferrer">
+                        Main site <i className="fas fa-arrow-up-right-from-square" aria-hidden />
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>
@@ -336,7 +345,7 @@ export default async function HomePage() {
                     <span className="sh-tl-cal-year">2027</span>
                     <small>{inMonth.length} {inMonth.length === 1 ? 'congress' : 'congresses'}</small>
                   </div>
-                  <ul className={inMonth.length > 2 ? 'is-crowded' : undefined}>
+                  <ul className={inMonth.length > 4 ? 'is-crowded is-wrapped' : inMonth.length > 2 ? 'is-crowded' : undefined}>
                     {inMonth.map(c => (
                       <li key={c.slug} style={tone(c)}>
                         <Link href={`/${c.slug}`} className="sh-tl-card">

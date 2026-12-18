@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "car-t-solid-tumours",
+      "title": "CAR-T in Solid Tumours",
+      "tagline": "Examine how engineered T-cell, NK and TIL therapies are being redesigned to infiltrate, persist and act within solid tumours.",
+      "details": "Examine how engineered T-cell, NK and TIL therapies are being redesigned to infiltrate, persist and act within solid tumours.",
+      "subtopics": [
+        "Antigen selection and heterogeneity",
+        "Armoured and logic-gated CARs",
+        "Trafficking and persistence",
+        "Toxicity management"
+      ]
+    },
+    {
+      "id": "bispecific-t-cell-engagers",
+      "title": "Bispecifics & T-Cell Engagers",
+      "tagline": "Discuss bispecific antibody formats and T-cell engagers that redirect immune killing toward haematological and solid tumours.",
+      "details": "Discuss bispecific antibody formats and T-cell engagers that redirect immune killing toward haematological and solid tumours.",
+      "subtopics": [
+        "Format and target design",
+        "Cytokine release management",
+        "Solid tumour applications",
+        "Combination strategies"
+      ]
+    },
+    {
+      "id": "neoantigen-mrna-cancer-vaccines",
+      "title": "Neoantigen & mRNA Vaccines",
+      "tagline": "Review personalised cancer vaccines built from tumour mutations, from neoantigen prediction to manufacturing and randomised trial results.",
+      "details": "Review personalised cancer vaccines built from tumour mutations, from neoantigen prediction to manufacturing and randomised trial results.",
+      "subtopics": [
+        "Neoantigen prediction",
+        "mRNA vaccine design",
+        "Combination with checkpoint inhibitors",
+        "Personalised manufacturing"
+      ]
+    },
+    {
+      "id": "immunotherapy-resistance",
+      "title": "Immunotherapy Resistance",
+      "tagline": "Explore the mechanisms behind primary and acquired resistance to checkpoint inhibitors and the strategies designed to overcome them.",
+      "details": "Explore the mechanisms behind primary and acquired resistance to checkpoint inhibitors and the strategies designed to overcome them.",
+      "subtopics": [
+        "Primary and acquired resistance",
+        "Cold-to-hot tumour conversion",
+        "Predictive biomarkers",
+        "Rational combinations"
+      ]
+    },
+    {
+      "id": "antibody-drug-conjugates",
+      "title": "Antibody-Drug Conjugates",
+      "tagline": "Discuss the design, payloads and clinical impact of antibody-drug conjugates that deliver potent therapy directly to tumour cells.",
+      "details": "Discuss the design, payloads and clinical impact of antibody-drug conjugates that deliver potent therapy directly to tumour cells.",
+      "subtopics": [
+        "Linker and payload chemistry",
+        "Target antigen selection",
+        "Bystander effect",
+        "Toxicity and resistance"
+      ]
+    },
+    {
+      "id": "radiopharmaceuticals-theranostics",
+      "title": "Radiopharmaceuticals & Theranostics",
+      "tagline": "Examine targeted radioligand therapies and paired diagnostic imaging that see and treat cancer with the same molecule.",
+      "details": "Examine targeted radioligand therapies and paired diagnostic imaging that see and treat cancer with the same molecule.",
+      "subtopics": [
+        "PSMA and SSTR targeting",
+        "Alpha-emitting isotopes",
+        "Dosimetry and imaging",
+        "Isotope supply"
+      ]
+    },
+    {
+      "id": "targeting-the-undruggable",
+      "title": "Targeting the Undruggable",
+      "tagline": "Explore the chemistry and biology opening targets long considered undruggable, from KRAS inhibitors to targeted protein degradation.",
+      "details": "Explore the chemistry and biology opening targets long considered undruggable, from KRAS inhibitors to targeted protein degradation.",
+      "subtopics": [
+        "KRAS inhibitors",
+        "PROTAC degraders",
+        "Molecular glues",
+        "Resistance mechanisms"
+      ]
+    },
+    {
+      "id": "microbiome-treatment-response",
+      "title": "Microbiome & Treatment Response",
+      "tagline": "Discuss how gut and tumour microbiomes shape responses to immunotherapy, chemotherapy and other cancer treatments.",
+      "details": "Discuss how gut and tumour microbiomes shape responses to immunotherapy, chemotherapy and other cancer treatments.",
+      "subtopics": [
+        "Gut microbiome and immunotherapy",
+        "Intratumoral microbes",
+        "Microbiota modulation",
+        "Antibiotic exposure effects"
+      ]
+    },
+    {
+      "id": "liquid-biopsy-ctdna-mrd",
+      "title": "Liquid Biopsy & ctDNA",
+      "tagline": "Review blood-based tumour profiling and ctDNA monitoring for treatment selection, minimal residual disease and early relapse detection.",
+      "details": "Review blood-based tumour profiling and ctDNA monitoring for treatment selection, minimal residual disease and early relapse detection.",
+      "subtopics": [
+        "ctDNA assay technologies",
+        "Minimal residual disease",
+        "Treatment monitoring",
+        "Clinical utility trials"
+      ]
+    },
+    {
+      "id": "multi-cancer-early-detection",
+      "title": "Multi-Cancer Early Detection",
+      "tagline": "Examine tests that detect many cancer types from a single sample, and the evidence needed before population-wide screening.",
+      "details": "Examine tests that detect many cancer types from a single sample, and the evidence needed before population-wide screening.",
+      "subtopics": [
+        "Methylation and fragmentomics",
+        "Screening trial design",
+        "Diagnostic follow-up pathways",
+        "Health-economic evaluation"
+      ]
+    },
+    {
+      "id": "spatial-biology-tumour-microenvironment",
+      "title": "Spatial Biology & TME",
+      "tagline": "Explore spatial transcriptomics and multiplexed imaging that map how tumour, immune and stromal cells organise and interact.",
+      "details": "Explore spatial transcriptomics and multiplexed imaging that map how tumour, immune and stromal cells organise and interact.",
+      "subtopics": [
+        "Spatial transcriptomics",
+        "Multiplexed imaging",
+        "Immune–stromal interactions",
+        "Spatial biomarkers"
+      ]
+    },
+    {
+      "id": "ai-digital-pathology-radiomics",
+      "title": "AI in Pathology & Radiomics",
+      "tagline": "Discuss AI models that read pathology slides and medical images to diagnose, grade and predict outcomes in cancer.",
+      "details": "Discuss AI models that read pathology slides and medical images to diagnose, grade and predict outcomes in cancer.",
+      "subtopics": [
+        "Whole-slide image analysis",
+        "Radiomic biomarkers",
+        "Outcome prediction",
+        "Clinical validation and regulation"
+      ]
+    },
+    {
+      "id": "early-onset-cancer",
+      "title": "Early-Onset Cancer",
+      "tagline": "Investigate the rising incidence of cancer in adults under fifty, its possible causes and the implications for screening policy.",
+      "details": "Investigate the rising incidence of cancer in adults under fifty, its possible causes and the implications for screening policy.",
+      "subtopics": [
+        "Epidemiological trends",
+        "Environmental and lifestyle exposures",
+        "Germline predisposition",
+        "Screening age policy"
+      ]
+    },
+    {
+      "id": "obesity-metabolism-cancer-risk",
+      "title": "Obesity & Cancer Risk",
+      "tagline": "Examine the metabolic and inflammatory links between obesity and cancer, including the potential role of GLP-1 based therapies.",
+      "details": "Examine the metabolic and inflammatory links between obesity and cancer, including the potential role of GLP-1 based therapies.",
+      "subtopics": [
+        "Metabolic signalling",
+        "Chronic inflammation",
+        "GLP-1 therapies and cancer risk",
+        "Prevention strategies"
+      ]
+    },
+    {
+      "id": "cachexia-survivorship-supportive-care",
+      "title": "Survivorship & Supportive Care",
+      "tagline": "Discuss cancer cachexia, long-term survivorship and the supportive care that protects quality of life during and after treatment.",
+      "details": "Discuss cancer cachexia, long-term survivorship and the supportive care that protects quality of life during and after treatment.",
+      "subtopics": [
+        "Cachexia mechanisms and treatment",
+        "Late effects of therapy",
+        "Psycho-oncology",
+        "Palliative and supportive care"
+      ]
+    },
+    {
+      "id": "global-cancer-care-equity",
+      "title": "Cancer Care Equity",
+      "tagline": "Address the gaps in access to cancer diagnosis, treatment and innovation between and within countries.",
+      "details": "Address the gaps in access to cancer diagnosis, treatment and innovation between and within countries.",
+      "subtopics": [
+        "Access to essential medicines",
+        "Radiotherapy capacity",
+        "Trial diversity",
+        "Affordable innovation"
+      ]
+    }
+  ]
+}

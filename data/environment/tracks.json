@@ -1,0 +1,184 @@
+{
+  "tracks": [
+    {
+      "id": "pfas-forever-chemicals",
+      "title": "PFAS & Forever Chemicals",
+      "tagline": "Examine how PFAS are detected, how they can be destroyed rather than moved, and how regulation is reshaping their use.",
+      "details": "Examine how PFAS are detected, how they can be destroyed rather than moved, and how regulation is reshaping their use.",
+      "subtopics": [
+        "Analytical detection",
+        "Destruction technologies",
+        "Drinking water limits",
+        "Source control and regulation"
+      ]
+    },
+    {
+      "id": "microplastics-nanoplastics",
+      "title": "Micro- & Nanoplastics",
+      "tagline": "Discuss the sources, fate and health effects of micro- and nanoplastics found in water, soil, air and human tissue.",
+      "details": "Discuss the sources, fate and health effects of micro- and nanoplastics found in water, soil, air and human tissue.",
+      "subtopics": [
+        "Sampling and analysis",
+        "Environmental fate",
+        "Human exposure and health",
+        "Reduction strategies"
+      ]
+    },
+    {
+      "id": "urban-heat-air-quality",
+      "title": "Urban Heat & Air Quality",
+      "tagline": "Explore the science of urban heat islands and air pollution, and the design choices that make cities liveable.",
+      "details": "Explore the science of urban heat islands and air pollution, and the design choices that make cities liveable.",
+      "subtopics": [
+        "Urban heat islands",
+        "Air quality monitoring",
+        "Health impacts",
+        "Cooling and greening strategies"
+      ]
+    },
+    {
+      "id": "water-scarcity-day-zero",
+      "title": "Water Scarcity",
+      "tagline": "Examine how cities approach and avoid Day Zero through demand management, diversified supply and drought planning.",
+      "details": "Examine how cities approach and avoid Day Zero through demand management, diversified supply and drought planning.",
+      "subtopics": [
+        "Urban water demand",
+        "Drought planning",
+        "Supply diversification",
+        "Lessons from Day-Zero cities"
+      ]
+    },
+    {
+      "id": "direct-potable-reuse",
+      "title": "Potable Reuse",
+      "tagline": "Discuss advanced treatment trains that turn wastewater into safe drinking water, and the public trust needed to adopt them.",
+      "details": "Discuss advanced treatment trains that turn wastewater into safe drinking water, and the public trust needed to adopt them.",
+      "subtopics": [
+        "Advanced treatment trains",
+        "Pathogen and contaminant control",
+        "Monitoring and validation",
+        "Public acceptance"
+      ]
+    },
+    {
+      "id": "desalination-brine-management",
+      "title": "Desalination",
+      "tagline": "Review desalination technologies, brine disposal and resource recovery, and the strategies that lower energy use.",
+      "details": "Review desalination technologies, brine disposal and resource recovery, and the strategies that lower energy use.",
+      "subtopics": [
+        "Membrane technologies",
+        "Brine management",
+        "Energy efficiency",
+        "Resource recovery"
+      ]
+    },
+    {
+      "id": "atmospheric-water-harvesting",
+      "title": "Atmospheric Water Harvesting",
+      "tagline": "Explore materials and devices that harvest water from air, and other emerging technologies for decentralised supply.",
+      "details": "Explore materials and devices that harvest water from air, and other emerging technologies for decentralised supply.",
+      "subtopics": [
+        "Sorbent materials",
+        "Fog and dew harvesting",
+        "Solar-driven systems",
+        "Decentralised supply"
+      ]
+    },
+    {
+      "id": "groundwater-transboundary-aquifers",
+      "title": "Groundwater & Aquifers",
+      "tagline": "Discuss groundwater depletion, aquifer recharge and the governance of aquifers shared across borders.",
+      "details": "Discuss groundwater depletion, aquifer recharge and the governance of aquifers shared across borders.",
+      "subtopics": [
+        "Satellite monitoring",
+        "Managed aquifer recharge",
+        "Groundwater quality",
+        "Transboundary governance"
+      ]
+    },
+    {
+      "id": "nature-based-solutions",
+      "title": "Nature-Based Solutions",
+      "tagline": "Examine wetlands, green roofs, sponge cities and other nature-based approaches to water, heat and flood management.",
+      "details": "Examine wetlands, green roofs, sponge cities and other nature-based approaches to water, heat and flood management.",
+      "subtopics": [
+        "Sponge cities",
+        "Constructed wetlands",
+        "Flood resilience",
+        "Performance evaluation"
+      ]
+    },
+    {
+      "id": "circular-economy-e-waste",
+      "title": "Circular Economy & E-Waste",
+      "tagline": "Review recycling, recovery and design strategies that keep materials—including critical minerals—in use.",
+      "details": "Review recycling, recovery and design strategies that keep materials—including critical minerals—in use.",
+      "subtopics": [
+        "E-waste recovery",
+        "Critical mineral recycling",
+        "Design for circularity",
+        "Policy and markets"
+      ]
+    },
+    {
+      "id": "carbon-capture-direct-air",
+      "title": "Carbon Capture & Removal",
+      "tagline": "Discuss point-source capture, direct air capture and the utilisation and storage routes that make removal durable.",
+      "details": "Discuss point-source capture, direct air capture and the utilisation and storage routes that make removal durable.",
+      "subtopics": [
+        "Direct air capture",
+        "Point-source capture",
+        "CO₂ utilisation",
+        "Storage and verification"
+      ]
+    },
+    {
+      "id": "climate-adaptation-finance",
+      "title": "Adaptation & Climate Finance",
+      "tagline": "Examine adaptation strategies, resilience planning and the finance mechanisms that pay for them.",
+      "details": "Examine adaptation strategies, resilience planning and the finance mechanisms that pay for them.",
+      "subtopics": [
+        "Climate risk assessment",
+        "Resilient infrastructure",
+        "Adaptation finance",
+        "Loss and damage"
+      ]
+    },
+    {
+      "id": "environmental-dna-biomonitoring",
+      "title": "Environmental DNA",
+      "tagline": "Explore eDNA and other next-generation tools that monitor biodiversity and ecosystem health at scale.",
+      "details": "Explore eDNA and other next-generation tools that monitor biodiversity and ecosystem health at scale.",
+      "subtopics": [
+        "eDNA sampling and metabarcoding",
+        "Remote sensing",
+        "Automated monitoring",
+        "Data standards"
+      ]
+    },
+    {
+      "id": "biodiversity-ecosystem-restoration",
+      "title": "Biodiversity & Restoration",
+      "tagline": "Discuss the science behind protecting 30% of land and sea by 2030 and restoring degraded ecosystems.",
+      "details": "Discuss the science behind protecting 30% of land and sea by 2030 and restoring degraded ecosystems.",
+      "subtopics": [
+        "Protected area design",
+        "Ecosystem restoration",
+        "Species recovery",
+        "Monitoring outcomes"
+      ]
+    },
+    {
+      "id": "environmental-justice-community-science",
+      "title": "Environmental Justice",
+      "tagline": "Address unequal exposure to pollution and climate risk, and the role of community science in evidence and action.",
+      "details": "Address unequal exposure to pollution and climate risk, and the role of community science in evidence and action.",
+      "subtopics": [
+        "Exposure inequality",
+        "Community-led monitoring",
+        "Participatory research",
+        "Policy and accountability"
+      ]
+    }
+  ]
+}

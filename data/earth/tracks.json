@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "amoc-tipping-points",
+      "title": "Tipping Points & AMOC",
+      "tagline": "Examine the evidence for climate tipping points, including the possible weakening or collapse of the Atlantic Meridional Overturning Circulation.",
+      "details": "Examine the evidence for climate tipping points, including the possible weakening or collapse of the Atlantic Meridional Overturning Circulation.",
+      "subtopics": [
+        "AMOC observations",
+        "Early-warning indicators",
+        "Coupled model projections",
+        "Cascading tipping risks"
+      ]
+    },
+    {
+      "id": "polar-ice-sea-level",
+      "title": "Ice Sheets & Sea Level",
+      "tagline": "Discuss ice-sheet dynamics in Greenland and Antarctica and their contribution to present and future sea level rise.",
+      "details": "Discuss ice-sheet dynamics in Greenland and Antarctica and their contribution to present and future sea level rise.",
+      "subtopics": [
+        "Marine ice-sheet instability",
+        "Ice–ocean interaction",
+        "Sea level projections",
+        "Coastal impacts"
+      ]
+    },
+    {
+      "id": "permafrost-arctic-carbon",
+      "title": "Permafrost Thaw",
+      "tagline": "Explore permafrost thaw, the release of carbon and methane, and the feedbacks it creates in the climate system.",
+      "details": "Explore permafrost thaw, the release of carbon and methane, and the feedbacks it creates in the climate system.",
+      "subtopics": [
+        "Permafrost carbon stocks",
+        "Abrupt thaw processes",
+        "Methane emissions",
+        "Infrastructure impacts"
+      ]
+    },
+    {
+      "id": "paleoclimate-deep-time",
+      "title": "Paleoclimate",
+      "tagline": "Review what ice cores, sediments and other archives reveal about past climates and the lessons they hold for the future.",
+      "details": "Review what ice cores, sediments and other archives reveal about past climates and the lessons they hold for the future.",
+      "subtopics": [
+        "Ice and sediment cores",
+        "Past warm periods",
+        "Climate sensitivity",
+        "Proxy–model comparison"
+      ]
+    },
+    {
+      "id": "marine-heatwaves-coral-reefs",
+      "title": "Marine Heatwaves & Coral",
+      "tagline": "Discuss the drivers of marine heatwaves, mass coral bleaching and the science of reef resilience and restoration.",
+      "details": "Discuss the drivers of marine heatwaves, mass coral bleaching and the science of reef resilience and restoration.",
+      "subtopics": [
+        "Heatwave drivers and forecasting",
+        "Coral bleaching",
+        "Reef restoration",
+        "Ecosystem impacts"
+      ]
+    },
+    {
+      "id": "ocean-deoxygenation-acidification",
+      "title": "Deoxygenation & Acidification",
+      "tagline": "Examine falling oxygen levels and rising acidity in the ocean, and their consequences for marine life and fisheries.",
+      "details": "Examine falling oxygen levels and rising acidity in the ocean, and their consequences for marine life and fisheries.",
+      "subtopics": [
+        "Oxygen minimum zones",
+        "Carbonate chemistry",
+        "Biological impacts",
+        "Observing networks"
+      ]
+    },
+    {
+      "id": "deep-sea-mining",
+      "title": "Deep-Sea Mining",
+      "tagline": "Review the science of deep-sea mineral deposits, the environmental impacts of extraction and the governance debate.",
+      "details": "Review the science of deep-sea mineral deposits, the environmental impacts of extraction and the governance debate.",
+      "subtopics": [
+        "Polymetallic nodules",
+        "Ecosystem baselines",
+        "Impact assessment",
+        "International governance"
+      ]
+    },
+    {
+      "id": "seabed-mapping",
+      "title": "Seabed Mapping",
+      "tagline": "Explore the technologies and collaborations mapping the global seafloor, and what high-resolution bathymetry reveals.",
+      "details": "Explore the technologies and collaborations mapping the global seafloor, and what high-resolution bathymetry reveals.",
+      "subtopics": [
+        "Multibeam bathymetry",
+        "Autonomous survey vehicles",
+        "Seafloor geology",
+        "Data sharing"
+      ]
+    },
+    {
+      "id": "ai-weather-prediction",
+      "title": "AI Weather Prediction",
+      "tagline": "Discuss machine-learning weather models that rival physics-based systems, and how they will change operational forecasting.",
+      "details": "Discuss machine-learning weather models that rival physics-based systems, and how they will change operational forecasting.",
+      "subtopics": [
+        "ML forecast models",
+        "Hybrid physics–AI systems",
+        "Verification and skill",
+        "Operational adoption"
+      ]
+    },
+    {
+      "id": "subseasonal-decadal-prediction",
+      "title": "S2D Prediction",
+      "tagline": "Examine forecasting on timescales from weeks to decades, and its value for agriculture, energy and disaster planning.",
+      "details": "Examine forecasting on timescales from weeks to decades, and its value for agriculture, energy and disaster planning.",
+      "subtopics": [
+        "Predictability sources",
+        "Ensemble systems",
+        "Climate services",
+        "Decision support"
+      ]
+    },
+    {
+      "id": "atmospheric-rivers-extreme-precipitation",
+      "title": "Atmospheric Rivers",
+      "tagline": "Explore atmospheric rivers and other drivers of extreme rainfall and flooding, and their changing behaviour in a warmer climate.",
+      "details": "Explore atmospheric rivers and other drivers of extreme rainfall and flooding, and their changing behaviour in a warmer climate.",
+      "subtopics": [
+        "Atmospheric river dynamics",
+        "Extreme rainfall attribution",
+        "Flood forecasting",
+        "Climate projections"
+      ]
+    },
+    {
+      "id": "satellite-observation-methane",
+      "title": "Satellite Observation & Methane",
+      "tagline": "Discuss satellite missions that monitor the Earth system, including the detection and attribution of methane super-emitters.",
+      "details": "Discuss satellite missions that monitor the Earth system, including the detection and attribution of methane super-emitters.",
+      "subtopics": [
+        "Methane plume detection",
+        "Greenhouse gas missions",
+        "Data fusion",
+        "Policy and verification"
+      ]
+    },
+    {
+      "id": "natural-hydrogen",
+      "title": "Natural Hydrogen",
+      "tagline": "Examine geological hydrogen—how it forms, where it accumulates and whether it can be produced at scale.",
+      "details": "Examine geological hydrogen—how it forms, where it accumulates and whether it can be produced at scale.",
+      "subtopics": [
+        "Generation processes",
+        "Exploration methods",
+        "Reservoir and seal",
+        "Resource assessment"
+      ]
+    },
+    {
+      "id": "superhot-rock-geothermal",
+      "title": "Superhot-Rock Geothermal",
+      "tagline": "Discuss enhanced and superhot-rock geothermal systems that could deliver firm, clean power almost anywhere.",
+      "details": "Discuss enhanced and superhot-rock geothermal systems that could deliver firm, clean power almost anywhere.",
+      "subtopics": [
+        "Enhanced geothermal systems",
+        "Superhot-rock drilling",
+        "Reservoir engineering",
+        "Induced seismicity"
+      ]
+    },
+    {
+      "id": "critical-minerals-geology",
+      "title": "Critical Minerals",
+      "tagline": "Review the geology, exploration and sustainable supply of the minerals the energy transition depends on.",
+      "details": "Review the geology, exploration and sustainable supply of the minerals the energy transition depends on.",
+      "subtopics": [
+        "Ore deposit models",
+        "Exploration technology",
+        "Supply security",
+        "Responsible mining"
+      ]
+    },
+    {
+      "id": "seismology-volcanology-early-warning",
+      "title": "Seismology & Volcanology",
+      "tagline": "Explore earthquake and volcano monitoring, forecasting and the early-warning systems that protect communities.",
+      "details": "Explore earthquake and volcano monitoring, forecasting and the early-warning systems that protect communities.",
+      "subtopics": [
+        "Earthquake early warning",
+        "Volcano monitoring",
+        "Fibre-optic seismology",
+        "Hazard communication"
+      ]
+    }
+  ]
+}

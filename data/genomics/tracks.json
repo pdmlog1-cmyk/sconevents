@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "prime-base-editing",
+      "title": "Prime & Base Editing",
+      "tagline": "Review precision editors that change single bases or write new sequence without double-strand breaks, and their path into the clinic.",
+      "details": "Review precision editors that change single bases or write new sequence without double-strand breaks, and their path into the clinic.",
+      "subtopics": [
+        "Editor engineering",
+        "Off-target assessment",
+        "Delivery strategies",
+        "First clinical results"
+      ]
+    },
+    {
+      "id": "in-vivo-gene-editing",
+      "title": "In Vivo Gene Editing",
+      "tagline": "Examine therapies that edit genes directly inside the body, from lipid nanoparticle delivery to durable single-dose treatments.",
+      "details": "Examine therapies that edit genes directly inside the body, from lipid nanoparticle delivery to durable single-dose treatments.",
+      "subtopics": [
+        "LNP and viral delivery",
+        "Liver and beyond",
+        "Durability and safety",
+        "Clinical trial design"
+      ]
+    },
+    {
+      "id": "epigenetic-editing",
+      "title": "Epigenetic Editing",
+      "tagline": "Discuss tools that switch genes on or off by rewriting epigenetic marks, without altering the underlying DNA sequence.",
+      "details": "Discuss tools that switch genes on or off by rewriting epigenetic marks, without altering the underlying DNA sequence.",
+      "subtopics": [
+        "CRISPR-based epi-editors",
+        "Durable gene silencing",
+        "Transcriptional activation",
+        "Therapeutic applications"
+      ]
+    },
+    {
+      "id": "human-pangenome",
+      "title": "Human Pangenome",
+      "tagline": "Explore pangenome references that capture human genetic diversity and improve variant discovery across populations.",
+      "details": "Explore pangenome references that capture human genetic diversity and improve variant discovery across populations.",
+      "subtopics": [
+        "Graph-based references",
+        "Structural variation",
+        "Under-represented populations",
+        "Clinical variant calling"
+      ]
+    },
+    {
+      "id": "long-read-sequencing",
+      "title": "Long-Read Sequencing",
+      "tagline": "Discuss long-read technologies that resolve complex regions, complete telomere-to-telomere genomes and detect variants short reads miss.",
+      "details": "Discuss long-read technologies that resolve complex regions, complete telomere-to-telomere genomes and detect variants short reads miss.",
+      "subtopics": [
+        "Telomere-to-telomere assemblies",
+        "Repeat and structural variants",
+        "Direct methylation calling",
+        "Clinical long-read diagnostics"
+      ]
+    },
+    {
+      "id": "single-cell-spatial-multi-omics",
+      "title": "Single-Cell & Spatial Omics",
+      "tagline": "Review methods that profile the genome, transcriptome and epigenome of individual cells in their tissue context.",
+      "details": "Review methods that profile the genome, transcriptome and epigenome of individual cells in their tissue context.",
+      "subtopics": [
+        "Single-cell sequencing",
+        "Spatial transcriptomics",
+        "Multi-modal integration",
+        "Cell atlases"
+      ]
+    },
+    {
+      "id": "rna-biology-therapeutics",
+      "title": "RNA-Targeted Therapeutics",
+      "tagline": "Examine RNA regulation and the antisense, siRNA and small-molecule therapies that target RNA directly.",
+      "details": "Examine RNA regulation and the antisense, siRNA and small-molecule therapies that target RNA directly.",
+      "subtopics": [
+        "Non-coding RNA function",
+        "Antisense oligonucleotides",
+        "siRNA therapeutics",
+        "RNA-targeting small molecules"
+      ]
+    },
+    {
+      "id": "ai-foundation-models-biology",
+      "title": "AI Foundation Models",
+      "tagline": "Discuss large models trained on DNA, RNA and protein sequence that predict function and propose new biological designs.",
+      "details": "Discuss large models trained on DNA, RNA and protein sequence that predict function and propose new biological designs.",
+      "subtopics": [
+        "Genomic language models",
+        "Variant effect prediction",
+        "Generative sequence design",
+        "Benchmarking and validation"
+      ]
+    },
+    {
+      "id": "protein-structure-design",
+      "title": "Protein Design",
+      "tagline": "Explore structure prediction and the generative design of proteins that have never existed in nature.",
+      "details": "Explore structure prediction and the generative design of proteins that have never existed in nature.",
+      "subtopics": [
+        "Structure prediction",
+        "De novo binders and enzymes",
+        "Experimental validation",
+        "Therapeutic proteins"
+      ]
+    },
+    {
+      "id": "synthetic-genomes",
+      "title": "Synthetic Genomes",
+      "tagline": "Review the design and construction of synthetic chromosomes, minimal cells and engineered organisms.",
+      "details": "Review the design and construction of synthetic chromosomes, minimal cells and engineered organisms.",
+      "subtopics": [
+        "Genome synthesis",
+        "Minimal cells",
+        "Genetic circuit design",
+        "Biosafety and biocontainment"
+      ]
+    },
+    {
+      "id": "organoids-model-systems",
+      "title": "Organoids & Model Systems",
+      "tagline": "Discuss organoids, assembloids and other human-derived models used to study development, disease and drug response.",
+      "details": "Discuss organoids, assembloids and other human-derived models used to study development, disease and drug response.",
+      "subtopics": [
+        "Organoid derivation",
+        "Assembloids and organ-on-chip",
+        "Disease modelling",
+        "Drug screening"
+      ]
+    },
+    {
+      "id": "polygenic-risk-scores",
+      "title": "Polygenic Risk Scores",
+      "tagline": "Examine how polygenic risk scores are built, validated across ancestries and integrated into clinical decision-making.",
+      "details": "Examine how polygenic risk scores are built, validated across ancestries and integrated into clinical decision-making.",
+      "subtopics": [
+        "Score construction",
+        "Cross-ancestry portability",
+        "Clinical integration",
+        "Communication of risk"
+      ]
+    },
+    {
+      "id": "pharmacogenomics",
+      "title": "Pharmacogenomics",
+      "tagline": "Review genetic variation that shapes drug efficacy and toxicity, and the implementation of pre-emptive pharmacogenomic testing.",
+      "details": "Review genetic variation that shapes drug efficacy and toxicity, and the implementation of pre-emptive pharmacogenomic testing.",
+      "subtopics": [
+        "Drug–gene interactions",
+        "Pre-emptive testing",
+        "Clinical decision support",
+        "Implementation outcomes"
+      ]
+    },
+    {
+      "id": "newborn-population-screening",
+      "title": "Genomic Screening",
+      "tagline": "Discuss genome sequencing for newborns and populations—its benefits, its limits and the ethical questions it raises.",
+      "details": "Discuss genome sequencing for newborns and populations—its benefits, its limits and the ethical questions it raises.",
+      "subtopics": [
+        "Newborn genome sequencing",
+        "Population screening programmes",
+        "Actionability and return of results",
+        "Ethical frameworks"
+      ]
+    },
+    {
+      "id": "rare-disease-n-of-1",
+      "title": "Rare Disease & n-of-1",
+      "tagline": "Explore rapid genomic diagnosis of rare disease and individualised therapies designed for a single patient.",
+      "details": "Explore rapid genomic diagnosis of rare disease and individualised therapies designed for a single patient.",
+      "subtopics": [
+        "Rapid genome diagnosis",
+        "Variant interpretation",
+        "Individualised ASO therapies",
+        "Regulatory pathways"
+      ]
+    },
+    {
+      "id": "genomic-data-governance",
+      "title": "Data Governance & Consent",
+      "tagline": "Address consent, privacy, data sharing and equity in the collection and use of genomic data.",
+      "details": "Address consent, privacy, data sharing and equity in the collection and use of genomic data.",
+      "subtopics": [
+        "Consent models",
+        "Privacy and security",
+        "Data-sharing frameworks",
+        "Equity and representation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "tracks": [
+    {
+      "id": "precision-breeding-gene-edited-crops",
+      "title": "Precision Breeding",
+      "tagline": "Examine gene editing for crop improvement and the regulatory pathways now opening for precision-bred plants.",
+      "details": "Examine gene editing for crop improvement and the regulatory pathways now opening for precision-bred plants.",
+      "subtopics": [
+        "Genome-editing tools in crops",
+        "Trait development",
+        "Regulatory frameworks",
+        "Public acceptance"
+      ]
+    },
+    {
+      "id": "engineering-photosynthesis",
+      "title": "Engineering Photosynthesis",
+      "tagline": "Discuss efforts to make photosynthesis more efficient, from Rubisco and photorespiration to canopy design.",
+      "details": "Discuss efforts to make photosynthesis more efficient, from Rubisco and photorespiration to canopy design.",
+      "subtopics": [
+        "Rubisco and carbon fixation",
+        "Photorespiration bypasses",
+        "Light-use efficiency",
+        "Field trials"
+      ]
+    },
+    {
+      "id": "nitrogen-fixation-cereals",
+      "title": "Nitrogen Fixation",
+      "tagline": "Review progress toward cereals that fix their own nitrogen and other strategies to cut synthetic fertiliser use.",
+      "details": "Review progress toward cereals that fix their own nitrogen and other strategies to cut synthetic fertiliser use.",
+      "subtopics": [
+        "Engineered symbioses",
+        "Associative diazotrophs",
+        "Nitrogen-use efficiency",
+        "Fertiliser emissions"
+      ]
+    },
+    {
+      "id": "heat-drought-salinity-tolerance",
+      "title": "Stress Tolerance",
+      "tagline": "Explore the genetics and physiology of crop tolerance to heat, drought and salinity in a warming climate.",
+      "details": "Explore the genetics and physiology of crop tolerance to heat, drought and salinity in a warming climate.",
+      "subtopics": [
+        "Stress signalling",
+        "Root architecture",
+        "Water-use efficiency",
+        "Breeding for resilience"
+      ]
+    },
+    {
+      "id": "speed-breeding-genomic-selection",
+      "title": "Speed Breeding",
+      "tagline": "Discuss speed breeding and genomic selection that shorten breeding cycles and accelerate genetic gain.",
+      "details": "Discuss speed breeding and genomic selection that shorten breeding cycles and accelerate genetic gain.",
+      "subtopics": [
+        "Speed-breeding protocols",
+        "Genomic prediction",
+        "High-throughput genotyping",
+        "Breeding programme design"
+      ]
+    },
+    {
+      "id": "soil-microbiome-biological-inputs",
+      "title": "Soil Microbiome",
+      "tagline": "Examine the soil microbiome and the biostimulants and biofertilisers designed to harness it.",
+      "details": "Examine the soil microbiome and the biostimulants and biofertilisers designed to harness it.",
+      "subtopics": [
+        "Soil microbial ecology",
+        "Biofertilisers",
+        "Biostimulants",
+        "Field efficacy"
+      ]
+    },
+    {
+      "id": "mycorrhizal-networks-roots",
+      "title": "Mycorrhizal Networks",
+      "tagline": "Discuss mycorrhizal fungi, root exudates and the interactions that shape nutrient uptake and plant health.",
+      "details": "Discuss mycorrhizal fungi, root exudates and the interactions that shape nutrient uptake and plant health.",
+      "subtopics": [
+        "Mycorrhizal symbiosis",
+        "Root exudates",
+        "Nutrient exchange",
+        "Rhizosphere engineering"
+      ]
+    },
+    {
+      "id": "emerging-crop-disease",
+      "title": "Emerging Crop Disease",
+      "tagline": "Review the spread of wheat blast, rusts and banana Fusarium wilt TR4, and the surveillance and resistance needed to stop them.",
+      "details": "Review the spread of wheat blast, rusts and banana Fusarium wilt TR4, and the surveillance and resistance needed to stop them.",
+      "subtopics": [
+        "Pathogen surveillance",
+        "Resistance genes",
+        "Disease forecasting",
+        "Integrated management"
+      ]
+    },
+    {
+      "id": "plant-single-cell-atlases",
+      "title": "Single-Cell Atlases",
+      "tagline": "Explore single-cell and spatial atlases that map plant development and cell identity in unprecedented detail.",
+      "details": "Explore single-cell and spatial atlases that map plant development and cell identity in unprecedented detail.",
+      "subtopics": [
+        "Single-cell transcriptomics",
+        "Spatial atlases",
+        "Cell fate and development",
+        "Regeneration"
+      ]
+    },
+    {
+      "id": "phenomics-drones-remote-sensing",
+      "title": "Phenomics & Remote Sensing",
+      "tagline": "Discuss high-throughput phenotyping with drones, satellites and sensors that measure crops at scale.",
+      "details": "Discuss high-throughput phenotyping with drones, satellites and sensors that measure crops at scale.",
+      "subtopics": [
+        "UAV phenotyping",
+        "Hyperspectral imaging",
+        "Machine-learning trait extraction",
+        "Digital agriculture"
+      ]
+    },
+    {
+      "id": "plant-natural-products",
+      "title": "Plant Natural Products",
+      "tagline": "Review plant natural products and the metabolic engineering that produces them in plants and microbes.",
+      "details": "Review plant natural products and the metabolic engineering that produces them in plants and microbes.",
+      "subtopics": [
+        "Biosynthetic pathways",
+        "Metabolic engineering",
+        "Medicinal plant compounds",
+        "Scale-up and production"
+      ]
+    },
+    {
+      "id": "orphan-underutilised-crops",
+      "title": "Orphan Crops",
+      "tagline": "Examine the improvement of orphan and underutilised crops that can diversify diets and strengthen food security.",
+      "details": "Examine the improvement of orphan and underutilised crops that can diversify diets and strengthen food security.",
+      "subtopics": [
+        "Genomic resources",
+        "Nutritional quality",
+        "Domestication",
+        "Seed systems"
+      ]
+    },
+    {
+      "id": "controlled-environment-agriculture",
+      "title": "Controlled Environment Agriculture",
+      "tagline": "Take a realistic look at vertical farms and controlled-environment agriculture—energy, economics and the crops that make sense.",
+      "details": "Take a realistic look at vertical farms and controlled-environment agriculture—energy, economics and the crops that make sense.",
+      "subtopics": [
+        "Lighting and energy use",
+        "Crop selection",
+        "Economics and business models",
+        "Automation"
+      ]
+    },
+    {
+      "id": "plant-protein-precision-fermentation",
+      "title": "Plant Protein",
+      "tagline": "Discuss plant-based proteins and precision fermentation as routes to sustainable food production.",
+      "details": "Discuss plant-based proteins and precision fermentation as routes to sustainable food production.",
+      "subtopics": [
+        "Protein crop improvement",
+        "Ingredient functionality",
+        "Precision fermentation",
+        "Consumer acceptance"
+      ]
+    },
+    {
+      "id": "pollinators-agroecology",
+      "title": "Pollinators & Agroecology",
+      "tagline": "Explore the role of pollinators and on-farm biodiversity in productive, resilient agroecological systems.",
+      "details": "Explore the role of pollinators and on-farm biodiversity in productive, resilient agroecological systems.",
+      "subtopics": [
+        "Pollinator health",
+        "Habitat management",
+        "Diversified cropping",
+        "Ecosystem services"
+      ]
+    },
+    {
+      "id": "carbon-farming-regenerative",
+      "title": "Carbon Farming",
+      "tagline": "Review regenerative practices and carbon farming, and the measurement needed to verify soil carbon gains.",
+      "details": "Review regenerative practices and carbon farming, and the measurement needed to verify soil carbon gains.",
+      "subtopics": [
+        "Soil carbon sequestration",
+        "Cover crops and no-till",
+        "Measurement and verification",
+        "Carbon markets"
+      ]
+    }
+  ]
+}

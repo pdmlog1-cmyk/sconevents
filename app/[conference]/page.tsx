@@ -19,7 +19,8 @@ function getLogoName(slug: string): string {
   const prefix = slug.split('-')[0].toLowerCase();
   const validLogos = [
     'addiction', 'biotechnology', 'cardiology', 'food', 'gastroenterology',
-    'neurology', 'obesity', 'pharmaceutical', 'physicalmedicine', 'surgery'
+    'neurology', 'obesity', 'pharmaceutical', 'physicalmedicine', 'surgery',
+    'microbiology', 'oncology', 'genomics', 'veterinary', 'environment', 'earth', 'energy', 'nano', 'chemistry', 'physics', 'engineering', 'plantscience', 'diagnostics', 'reproductive', 'nephrology'
   ];
   return validLogos.includes(prefix) ? prefix : 'cardiology';
 }
@@ -30,15 +31,19 @@ export async function generateMetadata({ params }: PageProps) {
   if (!conf) return { title: 'Conference Not Found' };
 
   const logoName = getLogoName(conference);
+  // SCON 2027 congresses have their own client favicons (public/favicons/<slug>.png)
+  const sconFav = ['microbiology', 'oncology', 'genomics', 'veterinary', 'environment', 'earth', 'energy', 'nano',
+    'chemistry', 'physics', 'engineering', 'plantscience', 'diagnostics', 'reproductive', 'nephrology'];
+  const fav = sconFav.includes(conference) ? `/favicons/${conference}.png` : `/logos/${logoName}.svg`;
 
   return {
     title: `Register · ${conf.short}`,
     description: `${conf.theme_primary} — ${conf.dates}, ${conf.country}. Reserve your seat at ${conf.short}.`,
     robots: { index: false, follow: true },
     icons: {
-      icon: `/logos/${logoName}.svg`,
-      shortcut: `/logos/${logoName}.svg`,
-      apple: `/logos/${logoName}.svg`,
+      icon: fav,
+      shortcut: fav,
+      apple: fav,
     },
   };
 }
@@ -59,16 +64,21 @@ export default async function ConferencePage({ params }: PageProps) {
 
   return (
     <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
-        strategy="afterInteractive"
-      />
-      <Script id={`gtag-init-${gtagId}`} strategy="afterInteractive">{`
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', '${gtagId}');
-      `}</Script>
+      {/* A conference without a gtag ID yet (the new SCON 2027 series) loads no analytics. */}
+      {gtagId && (
+        <>
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${gtagId}`}
+            strategy="afterInteractive"
+          />
+          <Script id={`gtag-init-${gtagId}`} strategy="afterInteractive">{`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${gtagId}');
+          `}</Script>
+        </>
+      )}
       {/* conference.json picks the layout: "v2" is the redesigned page, and
           anything else keeps the original LandingClient the other pages use. */}
       {conf.landing_style === 'v2' ? (

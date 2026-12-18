@@ -1,0 +1,208 @@
+{
+  "tracks": [
+    {
+      "id": "humanoid-robots-embodied-ai",
+      "title": "Humanoid Robots",
+      "tagline": "Examine humanoid robots and embodied AI moving from demonstrations into warehouses, factories and service roles.",
+      "details": "Examine humanoid robots and embodied AI moving from demonstrations into warehouses, factories and service roles.",
+      "subtopics": [
+        "Whole-body control",
+        "Robot foundation models",
+        "Dexterous manipulation",
+        "Deployment and safety"
+      ]
+    },
+    {
+      "id": "soft-robotics-hrc",
+      "title": "Soft Robotics & HRC",
+      "tagline": "Discuss soft actuators, compliant robots and the design of safe, effective collaboration between people and machines.",
+      "details": "Discuss soft actuators, compliant robots and the design of safe, effective collaboration between people and machines.",
+      "subtopics": [
+        "Soft actuators and sensors",
+        "Collaborative robot safety",
+        "Wearable robotics",
+        "Human factors"
+      ]
+    },
+    {
+      "id": "autonomous-vehicles-sensor-fusion",
+      "title": "Autonomous Vehicles",
+      "tagline": "Review perception, sensor fusion and decision-making for autonomous road, air and marine vehicles.",
+      "details": "Review perception, sensor fusion and decision-making for autonomous road, air and marine vehicles.",
+      "subtopics": [
+        "Lidar, radar and camera fusion",
+        "Localisation and mapping",
+        "Motion planning",
+        "Validation and safety cases"
+      ]
+    },
+    {
+      "id": "physics-informed-ml",
+      "title": "Physics-Informed ML",
+      "tagline": "Explore physics-informed neural networks and AI surrogates that replace simulations which once took days.",
+      "details": "Explore physics-informed neural networks and AI surrogates that replace simulations which once took days.",
+      "subtopics": [
+        "Physics-informed neural networks",
+        "Surrogate modelling",
+        "Uncertainty quantification",
+        "Engineering validation"
+      ]
+    },
+    {
+      "id": "digital-twins-mbse",
+      "title": "Digital Twins & MBSE",
+      "tagline": "Discuss digital twins and model-based systems engineering across the life cycle of complex products.",
+      "details": "Discuss digital twins and model-based systems engineering across the life cycle of complex products.",
+      "subtopics": [
+        "Twin architecture",
+        "Model-based systems engineering",
+        "Real-time data integration",
+        "Life-cycle management"
+      ]
+    },
+    {
+      "id": "generative-design-topology",
+      "title": "Generative Design",
+      "tagline": "Review generative design and topology optimisation methods that create high-performance, lightweight structures.",
+      "details": "Review generative design and topology optimisation methods that create high-performance, lightweight structures.",
+      "subtopics": [
+        "Topology optimisation",
+        "Generative algorithms",
+        "Multi-physics design",
+        "Design for manufacture"
+      ]
+    },
+    {
+      "id": "additive-manufacturing-qualification",
+      "title": "Additive Manufacturing",
+      "tagline": "Examine the process control, testing and standards needed to qualify additively manufactured parts for critical use.",
+      "details": "Examine the process control, testing and standards needed to qualify additively manufactured parts for critical use.",
+      "subtopics": [
+        "Process monitoring",
+        "Material qualification",
+        "Non-destructive testing",
+        "Certification pathways"
+      ]
+    },
+    {
+      "id": "predictive-maintenance-iiot",
+      "title": "Predictive Maintenance & IIoT",
+      "tagline": "Discuss sensor networks, analytics and machine learning that predict failures before they happen.",
+      "details": "Discuss sensor networks, analytics and machine learning that predict failures before they happen.",
+      "subtopics": [
+        "Condition monitoring",
+        "Remaining-life prediction",
+        "Edge analytics",
+        "Industrial cybersecurity"
+      ]
+    },
+    {
+      "id": "advanced-air-mobility-evtol",
+      "title": "Advanced Air Mobility",
+      "tagline": "Review eVTOL aircraft design, certification and the infrastructure needed for advanced air mobility.",
+      "details": "Review eVTOL aircraft design, certification and the infrastructure needed for advanced air mobility.",
+      "subtopics": [
+        "eVTOL design",
+        "Certification basis",
+        "Vertiport infrastructure",
+        "Noise and community acceptance"
+      ]
+    },
+    {
+      "id": "hydrogen-electric-aviation",
+      "title": "Hydrogen & Electric Aviation",
+      "tagline": "Discuss battery-electric, hybrid and hydrogen propulsion systems and their path to certified aircraft.",
+      "details": "Discuss battery-electric, hybrid and hydrogen propulsion systems and their path to certified aircraft.",
+      "subtopics": [
+        "Electric powertrains",
+        "Hydrogen fuel cells and combustion",
+        "Cryogenic fuel systems",
+        "Airframe integration"
+      ]
+    },
+    {
+      "id": "hypersonics-high-speed-flight",
+      "title": "Hypersonics",
+      "tagline": "Examine the aerodynamics, propulsion and materials challenges of hypersonic and high-speed flight.",
+      "details": "Examine the aerodynamics, propulsion and materials challenges of hypersonic and high-speed flight.",
+      "subtopics": [
+        "Scramjet propulsion",
+        "Thermal protection systems",
+        "High-speed aerodynamics",
+        "Flight testing"
+      ]
+    },
+    {
+      "id": "reusable-launch-orbital-debris",
+      "title": "Launch & Orbital Debris",
+      "tagline": "Discuss reusable launch systems, satellite megaconstellations and the engineering of a sustainable orbital environment.",
+      "details": "Discuss reusable launch systems, satellite megaconstellations and the engineering of a sustainable orbital environment.",
+      "subtopics": [
+        "Reusable launch vehicles",
+        "Constellation design",
+        "Debris tracking and removal",
+        "Space traffic management"
+      ]
+    },
+    {
+      "id": "wide-bandgap-power-electronics",
+      "title": "SiC & GaN Power Electronics",
+      "tagline": "Review silicon carbide and gallium nitride devices, converters and the reliability challenges of wide-bandgap power electronics.",
+      "details": "Review silicon carbide and gallium nitride devices, converters and the reliability challenges of wide-bandgap power electronics.",
+      "subtopics": [
+        "SiC and GaN devices",
+        "High-frequency converters",
+        "Packaging and thermal design",
+        "Reliability"
+      ]
+    },
+    {
+      "id": "ev-drivetrains-fast-charging",
+      "title": "EV Drivetrains & Charging",
+      "tagline": "Discuss electric drivetrains, battery thermal management and fast-charging systems for electric vehicles.",
+      "details": "Discuss electric drivetrains, battery thermal management and fast-charging systems for electric vehicles.",
+      "subtopics": [
+        "Electric machines",
+        "Battery thermal management",
+        "Fast-charging infrastructure",
+        "Vehicle-to-grid"
+      ]
+    },
+    {
+      "id": "microgrids-solid-state-transformers",
+      "title": "Microgrids & Smart Power",
+      "tagline": "Examine microgrids, solid-state transformers and the control systems that make power networks smarter.",
+      "details": "Examine microgrids, solid-state transformers and the control systems that make power networks smarter.",
+      "subtopics": [
+        "Microgrid control",
+        "Solid-state transformers",
+        "Protection and stability",
+        "Smart power systems"
+      ]
+    },
+    {
+      "id": "lightweight-structures-sustainable-design",
+      "title": "Lightweight Structures",
+      "tagline": "Review lightweight materials, structural design and life-cycle thinking for sustainable engineered products.",
+      "details": "Review lightweight materials, structural design and life-cycle thinking for sustainable engineered products.",
+      "subtopics": [
+        "Composite structures",
+        "Lightweight design",
+        "Life-cycle assessment",
+        "Design for circularity"
+      ]
+    },
+    {
+      "id": "thermal-fluid-energy-systems",
+      "title": "Thermal & Fluid Systems",
+      "tagline": "Discuss heat transfer, fluid mechanics and energy-system engineering, from cooling electronics to power plants.",
+      "details": "Discuss heat transfer, fluid mechanics and energy-system engineering, from cooling electronics to power plants.",
+      "subtopics": [
+        "Heat transfer and cooling",
+        "Computational fluid dynamics",
+        "Heat pumps and HVAC",
+        "Energy system efficiency"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "tracks": [
+    {
+      "id": "in-vitro-gametogenesis",
+      "title": "In Vitro Gametogenesis",
+      "tagline": "Examine progress toward generating eggs and sperm from stem cells, and the scientific and ethical questions it raises.",
+      "details": "Examine progress toward generating eggs and sperm from stem cells, and the scientific and ethical questions it raises.",
+      "subtopics": [
+        "Germ-cell derivation",
+        "Epigenetic reprogramming",
+        "Safety assessment",
+        "Ethics and regulation"
+      ]
+    },
+    {
+      "id": "ai-embryo-selection",
+      "title": "AI Embryo Selection",
+      "tagline": "Discuss AI-based embryo ranking and non-invasive assessment methods, and the evidence needed before clinical adoption.",
+      "details": "Discuss AI-based embryo ranking and non-invasive assessment methods, and the evidence needed before clinical adoption.",
+      "subtopics": [
+        "Time-lapse imaging",
+        "AI ranking models",
+        "Non-invasive testing",
+        "Clinical trial evidence"
+      ]
+    },
+    {
+      "id": "ivf-add-ons",
+      "title": "IVF Add-Ons",
+      "tagline": "Take an evidence-based look at IVF add-ons, how they are marketed and how regulators are responding.",
+      "details": "Take an evidence-based look at IVF add-ons, how they are marketed and how regulators are responding.",
+      "subtopics": [
+        "Evidence grading",
+        "Patient information",
+        "Regulation",
+        "Cost and access"
+      ]
+    },
+    {
+      "id": "preimplantation-genetic-testing",
+      "title": "Preimplantation Testing",
+      "tagline": "Review preimplantation genetic testing, including the science and controversy of polygenic embryo screening.",
+      "details": "Review preimplantation genetic testing, including the science and controversy of polygenic embryo screening.",
+      "subtopics": [
+        "PGT-A, PGT-M and PGT-SR",
+        "Mosaicism",
+        "Polygenic embryo screening",
+        "Counselling and ethics"
+      ]
+    },
+    {
+      "id": "male-fertility-andrology",
+      "title": "Male Fertility",
+      "tagline": "Examine trends in sperm quality, the causes of male infertility and advances in andrology.",
+      "details": "Examine trends in sperm quality, the causes of male infertility and advances in andrology.",
+      "subtopics": [
+        "Semen quality trends",
+        "Genetic causes",
+        "Sperm DNA integrity",
+        "Treatment advances"
+      ]
+    },
+    {
+      "id": "oncofertility-preservation",
+      "title": "Oncofertility",
+      "tagline": "Discuss fertility preservation for patients facing cancer treatment and other threats to fertility.",
+      "details": "Discuss fertility preservation for patients facing cancer treatment and other threats to fertility.",
+      "subtopics": [
+        "Oocyte and embryo freezing",
+        "Ovarian tissue cryopreservation",
+        "Paediatric preservation",
+        "Care pathways"
+      ]
+    },
+    {
+      "id": "endometriosis-diagnosis",
+      "title": "Endometriosis",
+      "tagline": "Explore new diagnostics and treatments that aim to cut the years-long delay in diagnosing endometriosis.",
+      "details": "Explore new diagnostics and treatments that aim to cut the years-long delay in diagnosing endometriosis.",
+      "subtopics": [
+        "Non-invasive diagnostics",
+        "Imaging and biomarkers",
+        "Pain management",
+        "Surgical care"
+      ]
+    },
+    {
+      "id": "pcos-metabolic-health",
+      "title": "PCOS",
+      "tagline": "Discuss polycystic ovary syndrome as a metabolic and reproductive condition across the life course.",
+      "details": "Discuss polycystic ovary syndrome as a metabolic and reproductive condition across the life course.",
+      "subtopics": [
+        "Diagnostic criteria",
+        "Insulin resistance",
+        "Fertility treatment",
+        "Long-term health"
+      ]
+    },
+    {
+      "id": "menopause-medicine",
+      "title": "Menopause Medicine",
+      "tagline": "Review hormone therapy and new non-hormonal treatments for menopausal symptoms and long-term health.",
+      "details": "Review hormone therapy and new non-hormonal treatments for menopausal symptoms and long-term health.",
+      "subtopics": [
+        "Hormone therapy evidence",
+        "Non-hormonal therapies",
+        "Bone and cardiovascular health",
+        "Workplace and access"
+      ]
+    },
+    {
+      "id": "environmental-toxicants-reproduction",
+      "title": "Environmental Toxicants",
+      "tagline": "Examine how endocrine disruptors, microplastics and other exposures affect fertility and reproductive health.",
+      "details": "Examine how endocrine disruptors, microplastics and other exposures affect fertility and reproductive health.",
+      "subtopics": [
+        "Endocrine-disrupting chemicals",
+        "Microplastic exposure",
+        "Exposure assessment",
+        "Regulation and prevention"
+      ]
+    },
+    {
+      "id": "uterus-transplantation-surgery",
+      "title": "Uterus Transplantation",
+      "tagline": "Discuss uterus transplantation outcomes and advances in reproductive and minimally invasive surgery.",
+      "details": "Discuss uterus transplantation outcomes and advances in reproductive and minimally invasive surgery.",
+      "subtopics": [
+        "Donor selection",
+        "Transplant outcomes",
+        "Robotic surgery",
+        "Fertility-sparing surgery"
+      ]
+    },
+    {
+      "id": "preeclampsia-maternal-cv-risk",
+      "title": "Preeclampsia",
+      "tagline": "Review screening and prevention of preeclampsia and its link to later maternal cardiovascular disease.",
+      "details": "Review screening and prevention of preeclampsia and its link to later maternal cardiovascular disease.",
+      "subtopics": [
+        "First-trimester screening",
+        "Aspirin prophylaxis",
+        "Biomarkers",
+        "Long-term cardiovascular follow-up"
+      ]
+    },
+    {
+      "id": "maternal-mortality-inequity",
+      "title": "Maternal Mortality",
+      "tagline": "Address the causes of maternal deaths and the inequities that shape who is most at risk.",
+      "details": "Address the causes of maternal deaths and the inequities that shape who is most at risk.",
+      "subtopics": [
+        "Causes of maternal death",
+        "Racial and socioeconomic disparities",
+        "Emergency obstetric care",
+        "Health-system solutions"
+      ]
+    },
+    {
+      "id": "glp1-fertility-pregnancy",
+      "title": "GLP-1 & Pregnancy",
+      "tagline": "Discuss the growing use of GLP-1 receptor agonists around conception and pregnancy, and the evidence on safety.",
+      "details": "Discuss the growing use of GLP-1 receptor agonists around conception and pregnancy, and the evidence on safety.",
+      "subtopics": [
+        "Weight loss before conception",
+        "Ovulation and fertility",
+        "Pregnancy safety data",
+        "Clinical guidance"
+      ]
+    },
+    {
+      "id": "cervical-cancer-hpv",
+      "title": "Cervical Cancer & HPV",
+      "tagline": "Review HPV vaccination, screening and treatment strategies toward the global elimination of cervical cancer.",
+      "details": "Review HPV vaccination, screening and treatment strategies toward the global elimination of cervical cancer.",
+      "subtopics": [
+        "HPV vaccination",
+        "Self-sampling and screening",
+        "Treatment of precancer",
+        "Elimination targets"
+      ]
+    },
+    {
+      "id": "adolescent-contraceptive-sexual-health",
+      "title": "Contraceptive & Sexual Health",
+      "tagline": "Discuss adolescent health, contraceptive innovation and sexual health services.",
+      "details": "Discuss adolescent health, contraceptive innovation and sexual health services.",
+      "subtopics": [
+        "New contraceptive methods",
+        "Adolescent services",
+        "STI prevention",
+        "Access and policy"
+      ]
+    },
+    {
+      "id": "womens-health-research-gap",
+      "title": "Research & Funding Gap",
+      "tagline": "Address the under-representation of women and women's conditions in research and funding.",
+      "details": "Address the under-representation of women and women's conditions in research and funding.",
+      "subtopics": [
+        "Funding disparities",
+        "Sex and gender in research",
+        "Trial inclusion",
+        "Policy and advocacy"
+      ]
+    }
+  ]
+}
