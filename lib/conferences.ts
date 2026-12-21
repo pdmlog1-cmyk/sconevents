@@ -247,7 +247,7 @@ export const CONFERENCES: ConferenceMeta[] = [
     short: 'SCON Micro 2027',
     mainSiteUrl: 'https://microbiologycongress.com',
     dataFolder: 'microbiology',
-    gtagId: '',
+    gtagId: 'G-ZVDLFVE7JB',
     theme: {
       ink: '#062337',
       paper: '#ffffff',
