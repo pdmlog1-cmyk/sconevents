@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Chemistry & Chemical Sciences",
-  "short": "SCON Chem 2027",
+  "name": "Annual Congress on Chemistry & Chemical Sciences",
+  "short": "Chemistry Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Chemistry & Chemical Sciences",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Chemistry & Chemical Sciences",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "NOVEMBER 21–22, 2027",
@@ -20,7 +20,7 @@
     "the Circular Molecule"
   ],
   "theme_blurb": "Chemistry at Machine Speed — Autonomous Discovery and the Circular Molecule.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Chemistry & Chemical Sciences",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in Barcelona for synthetic, analytical, physical, computational and industrial chemists — in person and online.",
@@ -87,7 +87,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Chemistry at Machine Speed.",
-  "about_lead": "SCON Chemistry 2027 brings together synthetic, analytical, physical, computational and industrial chemists, alongside catalysis and process chemistry specialists.",
+  "about_lead": "Chemistry Annual Congress brings together synthetic, analytical, physical, computational and industrial chemists, alongside catalysis and process chemistry specialists.",
   "about_body": "Chemistry is being automated in a way that changes what a laboratory is. Self-driving labs now design, run and interpret their own experiments, compressing discovery cycles from months to days, while generative models propose molecules no chemist would have drawn.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

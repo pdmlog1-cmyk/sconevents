@@ -1,89 +1,89 @@
 {
   "pages": {
     "index": {
-      "title": "World Congress on Mechanical, Electrical & Aerospace Engineering | SCON Engg 2027 Barcelona",
-      "description": "Join SCON Engg 2027 — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
-      "keywords": "Engineering Conference, SCON Engg 2027, Engineering 2027"
+      "title": "Annual Congress on Mechanical, Electrical & Aerospace Engineering | Engineering Annual Congress Barcelona",
+      "description": "Join Engineering Annual Congress — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
+      "keywords": "Engineering Conference, Engineering Annual Congress, Engineering 2027"
     },
     "sessions": {
-      "title": "Sessions & Tracks | SCON Engg 2027",
-      "description": "Explore the 17 scientific topics of SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Sessions, Engineering Tracks"
+      "title": "Sessions & Tracks | Engineering Annual Congress",
+      "description": "Explore the 17 scientific topics of Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Sessions, Engineering Tracks"
     },
     "scientific_program": {
-      "title": "Scientific Program | SCON Engg 2027",
-      "description": "Full two-day scientific program for SCON Engg 2027 — keynotes, plenary, parallel tracks, posters and workshops.",
-      "keywords": "SCON Engg 2027 Program, Engineering Schedule"
+      "title": "Scientific Program | Engineering Annual Congress",
+      "description": "Full two-day scientific program for Engineering Annual Congress — keynotes, plenary, parallel tracks, posters and workshops.",
+      "keywords": "Engineering Annual Congress Program, Engineering Schedule"
     },
     "speakers": {
-      "title": "Keynote & Invited Speakers | SCON Engg 2027",
-      "description": "Meet keynote, plenary and invited speakers presenting at SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Speakers, Engineering Keynote"
+      "title": "Keynote & Invited Speakers | Engineering Annual Congress",
+      "description": "Meet keynote, plenary and invited speakers presenting at Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Speakers, Engineering Keynote"
     },
     "committee": {
-      "title": "Committee | SCON Engg 2027",
-      "description": "Organizing, scientific and advisory committee members guiding SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Committee, Engineering Organizing Committee"
+      "title": "Committee | Engineering Annual Congress",
+      "description": "Organizing, scientific and advisory committee members guiding Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Committee, Engineering Organizing Committee"
     },
     "submit_abstract": {
-      "title": "Submit Abstract | SCON Engg 2027",
-      "description": "Submit your abstract for SCON Engg 2027. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
-      "keywords": "SCON Engg 2027 Abstract Submission, Engineering Call for Papers"
+      "title": "Submit Abstract | Engineering Annual Congress",
+      "description": "Submit your abstract for Engineering Annual Congress. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
+      "keywords": "Engineering Annual Congress Abstract Submission, Engineering Call for Papers"
     },
     "register": {
-      "title": "Register | SCON Engg 2027",
-      "description": "Register for SCON Engg 2027. Early bird, standard and on-site fees for speakers, delegates and students.",
-      "keywords": "SCON Engg 2027 Registration, Engineering Conference Fees"
+      "title": "Register | Engineering Annual Congress",
+      "description": "Register for Engineering Annual Congress. Early bird, standard and on-site fees for speakers, delegates and students.",
+      "keywords": "Engineering Annual Congress Registration, Engineering Conference Fees"
     },
     "register_details": {
-      "title": "Registration Details | SCON Engg 2027",
-      "description": "Detailed pricing breakdown for SCON Engg 2027 — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
-      "keywords": "SCON Engg 2027 Pricing, Engineering Registration Fees"
+      "title": "Registration Details | Engineering Annual Congress",
+      "description": "Detailed pricing breakdown for Engineering Annual Congress — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
+      "keywords": "Engineering Annual Congress Pricing, Engineering Registration Fees"
     },
     "venue": {
-      "title": "Venue | SCON Engg 2027",
-      "description": "Venue and travel information for SCON Engg 2027 in Barcelona.",
-      "keywords": "SCON Engg 2027 Venue, Engineering Conference Barcelona"
+      "title": "Venue | Engineering Annual Congress",
+      "description": "Venue and travel information for Engineering Annual Congress in Barcelona.",
+      "keywords": "Engineering Annual Congress Venue, Engineering Conference Barcelona"
     },
     "sponsor_exhibitor": {
-      "title": "Sponsorship & Exhibition | SCON Engg 2027",
-      "description": "Sponsorship and exhibition opportunities at SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Sponsorship, Engineering Exhibitor"
+      "title": "Sponsorship & Exhibition | Engineering Annual Congress",
+      "description": "Sponsorship and exhibition opportunities at Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Sponsorship, Engineering Exhibitor"
     },
     "guidelines": {
-      "title": "Guidelines | SCON Engg 2027",
-      "description": "Speaker, poster and participant guidelines for SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Guidelines"
+      "title": "Guidelines | Engineering Annual Congress",
+      "description": "Speaker, poster and participant guidelines for Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Guidelines"
     },
     "faqs": {
-      "title": "FAQs | SCON Engg 2027",
-      "description": "Frequently asked questions about SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 FAQ"
+      "title": "FAQs | Engineering Annual Congress",
+      "description": "Frequently asked questions about Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress FAQ"
     },
     "list_of_topics": {
-      "title": "List of Topics | SCON Engg 2027",
-      "description": "Full list of session topics across the 17 scientific topics of SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Topics, Engineering Session Topics"
+      "title": "List of Topics | Engineering Annual Congress",
+      "description": "Full list of session topics across the 17 scientific topics of Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Topics, Engineering Session Topics"
     },
     "conferences_gallery": {
-      "title": "Past Conferences Gallery | SCON Engg 2027",
+      "title": "Past Conferences Gallery | Engineering Annual Congress",
       "description": "Photos and highlights from previous editions of our engineering conferences.",
-      "keywords": "SCON Engg 2027 Gallery, Past Engineering Conferences"
+      "keywords": "Engineering Annual Congress Gallery, Past Engineering Conferences"
     },
     "privacy": {
-      "title": "Privacy Policy | SCON Engg 2027",
-      "description": "Privacy policy for SCON Engg 2027.",
-      "keywords": "SCON Engg 2027 Privacy"
+      "title": "Privacy Policy | Engineering Annual Congress",
+      "description": "Privacy policy for Engineering Annual Congress.",
+      "keywords": "Engineering Annual Congress Privacy"
     },
     "terms": {
-      "title": "Terms of Use | SCON Engg 2027",
-      "description": "Terms of use for the SCON Engg 2027 website.",
-      "keywords": "SCON Engg 2027 Terms"
+      "title": "Terms of Use | Engineering Annual Congress",
+      "description": "Terms of use for the Engineering Annual Congress website.",
+      "keywords": "Engineering Annual Congress Terms"
     },
     "contact": {
-      "title": "Contact Us | SCON Engg 2027",
-      "description": "Get in touch with the SCON Engg 2027 organizing team.",
-      "keywords": "SCON Engg 2027 Contact, Engineering Medicine Conference"
+      "title": "Contact Us | Engineering Annual Congress",
+      "description": "Get in touch with the Engineering Annual Congress organizing team.",
+      "keywords": "Engineering Annual Congress Contact, Engineering Medicine Conference"
     }
   }
 }

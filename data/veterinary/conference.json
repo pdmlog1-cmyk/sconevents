@@ -1,10 +1,10 @@
 {
-  "name": "Global Congress on Veterinary Medicine, Animal Health & One Health",
-  "short": "SCON Vet 2027",
+  "name": "Annual Congress on Veterinary Medicine, Animal Health & One Health",
+  "short": "Veterinary Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "Global Congress on Veterinary Medicine, Animal Health & One Health",
-  "edition": "Global Congress · Hybrid",
+  "tagline": "Annual Congress on Veterinary Medicine, Animal Health & One Health",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 2–3, 2027",
@@ -21,7 +21,7 @@
     "Animal Wellbeing"
   ],
   "theme_blurb": "One Health at the Frontline — Spillover, Stewardship and Animal Wellbeing.",
-  "hero_title_lead": "Global Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Veterinary Medicine, Animal Health & One Health",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for veterinarians, animal health researchers, epidemiologists and One Health practitioners — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "One Health at the Frontline.",
-  "about_lead": "SCON Veterinary 2027 convenes veterinarians, animal health researchers, livestock and aquaculture scientists, epidemiologists and One Health practitioners.",
+  "about_lead": "Veterinary Annual Congress convenes veterinarians, animal health researchers, livestock and aquaculture scientists, epidemiologists and One Health practitioners.",
   "about_body": "The case for One Health stopped being theoretical when H5N1 moved into dairy cattle and began infecting the people who work with them. Three quarters of emerging human infections originate in animals, which makes veterinary surveillance the earliest warning system public health has.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

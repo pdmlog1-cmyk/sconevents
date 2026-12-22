@@ -1,10 +1,10 @@
 {
-  "name": "Global Congress on Pathology, Laboratory Medicine & Medical Imaging",
-  "short": "SCON Diagnostics 2027",
+  "name": "Annual Congress on Pathology, Laboratory Medicine & Medical Imaging",
+  "short": "Diagnostics Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "Global Congress on Pathology, Laboratory Medicine & Medical Imaging",
-  "edition": "Global Congress · Hybrid",
+  "tagline": "Annual Congress on Pathology, Laboratory Medicine & Medical Imaging",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 6–7, 2027",
@@ -19,7 +19,7 @@
     "Diagnostics in the Age of AI"
   ],
   "theme_blurb": "Seeing Sooner, Knowing More — Diagnostics in the Age of AI.",
-  "hero_title_lead": "Global Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Pathology, Laboratory Medicine & Medical Imaging",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for pathologists, laboratory medicine specialists, radiologists and imaging scientists — in person and online.",
@@ -86,7 +86,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Seeing Sooner, Knowing More.",
-  "about_lead": "SCON Medical Diagnostics 2027 brings pathologists, laboratory medicine specialists, radiologists, imaging scientists, clinical scientists and diagnostic technology developers into one programme.",
+  "about_lead": "Diagnostics Annual Congress brings pathologists, laboratory medicine specialists, radiologists, imaging scientists, clinical scientists and diagnostic technology developers into one programme.",
   "about_body": "Every treatment decision begins with a diagnosis, and diagnosis is being rebuilt from the ground up. Foundation models trained on millions of slides now detect patterns pathologists were never taught to look for.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

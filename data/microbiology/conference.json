@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Microbiology, Infectious Diseases & Vaccines",
-  "short": "SCON Micro 2027",
+  "name": "Annual Congress on Microbiology, Infectious Diseases & Vaccines",
+  "short": "Microbiology Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Microbiology, Infectious Diseases & Vaccines",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Microbiology, Infectious Diseases & Vaccines",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "OCTOBER 18–19, 2027",
@@ -21,7 +21,7 @@
     "Global Readiness"
   ],
   "theme_blurb": "Outpacing the Next Pandemic — Resistance, Rapid Vaccines and Global Readiness.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Microbiology, Infectious Diseases & Vaccines",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in Singapore for microbiologists, virologists, vaccinologists, AMR researchers and public health scientists — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Outpacing the next pandemic.",
-  "about_lead": "SCON Microbiology 2027 brings together clinical and environmental microbiologists, virologists, vaccinologists, AMR researchers, public health scientists and the biotech teams working at the edge of outbreak response — laboratory, clinic, surveillance and manufacturing in one room.",
+  "about_lead": "Microbiology Annual Congress brings together clinical and environmental microbiologists, virologists, vaccinologists, AMR researchers, public health scientists and the biotech teams working at the edge of outbreak response — laboratory, clinic, surveillance and manufacturing in one room.",
   "about_body": "Antimicrobial resistance already kills more people each year than malaria and HIV combined, while H5N1 moves through mammal populations it had never touched before. Biotech teams are compressing vaccine timelines from years into weeks to keep pace.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

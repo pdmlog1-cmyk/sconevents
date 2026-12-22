@@ -1,89 +1,89 @@
 {
   "pages": {
     "index": {
-      "title": "World Congress on Microbiology, Infectious Diseases & Vaccines | SCON Micro 2027 Singapore",
-      "description": "Join SCON Micro 2027 — October 18-19, 2027 in Singapore. 9+ scientific tracks, keynotes from leading institutions.",
-      "keywords": "Microbiology Conference, SCON Micro 2027, Microbiology 2027"
+      "title": "Annual Congress on Microbiology, Infectious Diseases & Vaccines | Microbiology Annual Congress Singapore",
+      "description": "Join Microbiology Annual Congress — October 18-19, 2027 in Singapore. 9+ scientific tracks, keynotes from leading institutions.",
+      "keywords": "Microbiology Conference, Microbiology Annual Congress, Microbiology 2027"
     },
     "sessions": {
-      "title": "Sessions & Tracks | SCON Micro 2027",
-      "description": "Explore the 9 scientific tracks of SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Sessions, Microbiology Tracks"
+      "title": "Sessions & Tracks | Microbiology Annual Congress",
+      "description": "Explore the 9 scientific tracks of Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Sessions, Microbiology Tracks"
     },
     "scientific_program": {
-      "title": "Scientific Program | SCON Micro 2027",
-      "description": "Full two-day scientific program for SCON Micro 2027 — keynotes, plenary, parallel tracks, posters and workshops.",
-      "keywords": "SCON Micro 2027 Program, Microbiology Schedule"
+      "title": "Scientific Program | Microbiology Annual Congress",
+      "description": "Full two-day scientific program for Microbiology Annual Congress — keynotes, plenary, parallel tracks, posters and workshops.",
+      "keywords": "Microbiology Annual Congress Program, Microbiology Schedule"
     },
     "speakers": {
-      "title": "Keynote & Invited Speakers | SCON Micro 2027",
-      "description": "Meet keynote, plenary and invited speakers presenting at SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Speakers, Microbiology Keynote"
+      "title": "Keynote & Invited Speakers | Microbiology Annual Congress",
+      "description": "Meet keynote, plenary and invited speakers presenting at Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Speakers, Microbiology Keynote"
     },
     "committee": {
-      "title": "Committee | SCON Micro 2027",
-      "description": "Organizing, scientific and advisory committee members guiding SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Committee, Microbiology Organizing Committee"
+      "title": "Committee | Microbiology Annual Congress",
+      "description": "Organizing, scientific and advisory committee members guiding Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Committee, Microbiology Organizing Committee"
     },
     "submit_abstract": {
-      "title": "Submit Abstract | SCON Micro 2027",
-      "description": "Submit your abstract for SCON Micro 2027. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
-      "keywords": "SCON Micro 2027 Abstract Submission, Microbiology Call for Papers"
+      "title": "Submit Abstract | Microbiology Annual Congress",
+      "description": "Submit your abstract for Microbiology Annual Congress. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
+      "keywords": "Microbiology Annual Congress Abstract Submission, Microbiology Call for Papers"
     },
     "register": {
-      "title": "Register | SCON Micro 2027",
-      "description": "Register for SCON Micro 2027. Early bird, standard and on-site fees for speakers, delegates and students.",
-      "keywords": "SCON Micro 2027 Registration, Microbiology Conference Fees"
+      "title": "Register | Microbiology Annual Congress",
+      "description": "Register for Microbiology Annual Congress. Early bird, standard and on-site fees for speakers, delegates and students.",
+      "keywords": "Microbiology Annual Congress Registration, Microbiology Conference Fees"
     },
     "register_details": {
-      "title": "Registration Details | SCON Micro 2027",
-      "description": "Detailed pricing breakdown for SCON Micro 2027 — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
-      "keywords": "SCON Micro 2027 Pricing, Microbiology Registration Fees"
+      "title": "Registration Details | Microbiology Annual Congress",
+      "description": "Detailed pricing breakdown for Microbiology Annual Congress — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
+      "keywords": "Microbiology Annual Congress Pricing, Microbiology Registration Fees"
     },
     "venue": {
-      "title": "Venue | SCON Micro 2027",
-      "description": "Venue and travel information for SCON Micro 2027 in Singapore.",
-      "keywords": "SCON Micro 2027 Venue, Microbiology Conference Singapore"
+      "title": "Venue | Microbiology Annual Congress",
+      "description": "Venue and travel information for Microbiology Annual Congress in Singapore.",
+      "keywords": "Microbiology Annual Congress Venue, Microbiology Conference Singapore"
     },
     "sponsor_exhibitor": {
-      "title": "Sponsorship & Exhibition | SCON Micro 2027",
-      "description": "Sponsorship and exhibition opportunities at SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Sponsorship, Microbiology Exhibitor"
+      "title": "Sponsorship & Exhibition | Microbiology Annual Congress",
+      "description": "Sponsorship and exhibition opportunities at Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Sponsorship, Microbiology Exhibitor"
     },
     "guidelines": {
-      "title": "Guidelines | SCON Micro 2027",
-      "description": "Speaker, poster and participant guidelines for SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Guidelines"
+      "title": "Guidelines | Microbiology Annual Congress",
+      "description": "Speaker, poster and participant guidelines for Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Guidelines"
     },
     "faqs": {
-      "title": "FAQs | SCON Micro 2027",
-      "description": "Frequently asked questions about SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 FAQ"
+      "title": "FAQs | Microbiology Annual Congress",
+      "description": "Frequently asked questions about Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress FAQ"
     },
     "list_of_topics": {
-      "title": "List of Topics | SCON Micro 2027",
-      "description": "Full list of session topics across the 9 scientific tracks of SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Topics, Microbiology Session Topics"
+      "title": "List of Topics | Microbiology Annual Congress",
+      "description": "Full list of session topics across the 9 scientific tracks of Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Topics, Microbiology Session Topics"
     },
     "conferences_gallery": {
-      "title": "Past Conferences Gallery | SCON Micro 2027",
+      "title": "Past Conferences Gallery | Microbiology Annual Congress",
       "description": "Photos and highlights from previous editions of our microbiology conferences.",
-      "keywords": "SCON Micro 2027 Gallery, Past Microbiology Conferences"
+      "keywords": "Microbiology Annual Congress Gallery, Past Microbiology Conferences"
     },
     "privacy": {
-      "title": "Privacy Policy | SCON Micro 2027",
-      "description": "Privacy policy for SCON Micro 2027.",
-      "keywords": "SCON Micro 2027 Privacy"
+      "title": "Privacy Policy | Microbiology Annual Congress",
+      "description": "Privacy policy for Microbiology Annual Congress.",
+      "keywords": "Microbiology Annual Congress Privacy"
     },
     "terms": {
-      "title": "Terms of Use | SCON Micro 2027",
-      "description": "Terms of use for the SCON Micro 2027 website.",
-      "keywords": "SCON Micro 2027 Terms"
+      "title": "Terms of Use | Microbiology Annual Congress",
+      "description": "Terms of use for the Microbiology Annual Congress website.",
+      "keywords": "Microbiology Annual Congress Terms"
     },
     "contact": {
-      "title": "Contact Us | SCON Micro 2027",
-      "description": "Get in touch with the SCON Micro 2027 organizing team.",
-      "keywords": "SCON Micro 2027 Contact, Microbiology Medicine Conference"
+      "title": "Contact Us | Microbiology Annual Congress",
+      "description": "Get in touch with the Microbiology Annual Congress organizing team.",
+      "keywords": "Microbiology Annual Congress Contact, Microbiology Medicine Conference"
     }
   }
 }

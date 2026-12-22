@@ -1,89 +1,89 @@
 {
   "pages": {
     "index": {
-      "title": "World Congress on Physics & Applied Physical Sciences | SCON Physics 2027 Barcelona",
-      "description": "Join SCON Physics 2027 — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
-      "keywords": "Physics Conference, SCON Physics 2027, Physics 2027"
+      "title": "Annual Congress on Physics & Applied Physical Sciences | Physics Annual Congress Barcelona",
+      "description": "Join Physics Annual Congress — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
+      "keywords": "Physics Conference, Physics Annual Congress, Physics 2027"
     },
     "sessions": {
-      "title": "Sessions & Tracks | SCON Physics 2027",
-      "description": "Explore the 16 scientific topics of SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Sessions, Physics Tracks"
+      "title": "Sessions & Tracks | Physics Annual Congress",
+      "description": "Explore the 16 scientific topics of Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Sessions, Physics Tracks"
     },
     "scientific_program": {
-      "title": "Scientific Program | SCON Physics 2027",
-      "description": "Full two-day scientific program for SCON Physics 2027 — keynotes, plenary, parallel tracks, posters and workshops.",
-      "keywords": "SCON Physics 2027 Program, Physics Schedule"
+      "title": "Scientific Program | Physics Annual Congress",
+      "description": "Full two-day scientific program for Physics Annual Congress — keynotes, plenary, parallel tracks, posters and workshops.",
+      "keywords": "Physics Annual Congress Program, Physics Schedule"
     },
     "speakers": {
-      "title": "Keynote & Invited Speakers | SCON Physics 2027",
-      "description": "Meet keynote, plenary and invited speakers presenting at SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Speakers, Physics Keynote"
+      "title": "Keynote & Invited Speakers | Physics Annual Congress",
+      "description": "Meet keynote, plenary and invited speakers presenting at Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Speakers, Physics Keynote"
     },
     "committee": {
-      "title": "Committee | SCON Physics 2027",
-      "description": "Organizing, scientific and advisory committee members guiding SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Committee, Physics Organizing Committee"
+      "title": "Committee | Physics Annual Congress",
+      "description": "Organizing, scientific and advisory committee members guiding Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Committee, Physics Organizing Committee"
     },
     "submit_abstract": {
-      "title": "Submit Abstract | SCON Physics 2027",
-      "description": "Submit your abstract for SCON Physics 2027. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
-      "keywords": "SCON Physics 2027 Abstract Submission, Physics Call for Papers"
+      "title": "Submit Abstract | Physics Annual Congress",
+      "description": "Submit your abstract for Physics Annual Congress. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
+      "keywords": "Physics Annual Congress Abstract Submission, Physics Call for Papers"
     },
     "register": {
-      "title": "Register | SCON Physics 2027",
-      "description": "Register for SCON Physics 2027. Early bird, standard and on-site fees for speakers, delegates and students.",
-      "keywords": "SCON Physics 2027 Registration, Physics Conference Fees"
+      "title": "Register | Physics Annual Congress",
+      "description": "Register for Physics Annual Congress. Early bird, standard and on-site fees for speakers, delegates and students.",
+      "keywords": "Physics Annual Congress Registration, Physics Conference Fees"
     },
     "register_details": {
-      "title": "Registration Details | SCON Physics 2027",
-      "description": "Detailed pricing breakdown for SCON Physics 2027 — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
-      "keywords": "SCON Physics 2027 Pricing, Physics Registration Fees"
+      "title": "Registration Details | Physics Annual Congress",
+      "description": "Detailed pricing breakdown for Physics Annual Congress — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
+      "keywords": "Physics Annual Congress Pricing, Physics Registration Fees"
     },
     "venue": {
-      "title": "Venue | SCON Physics 2027",
-      "description": "Venue and travel information for SCON Physics 2027 in Barcelona.",
-      "keywords": "SCON Physics 2027 Venue, Physics Conference Barcelona"
+      "title": "Venue | Physics Annual Congress",
+      "description": "Venue and travel information for Physics Annual Congress in Barcelona.",
+      "keywords": "Physics Annual Congress Venue, Physics Conference Barcelona"
     },
     "sponsor_exhibitor": {
-      "title": "Sponsorship & Exhibition | SCON Physics 2027",
-      "description": "Sponsorship and exhibition opportunities at SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Sponsorship, Physics Exhibitor"
+      "title": "Sponsorship & Exhibition | Physics Annual Congress",
+      "description": "Sponsorship and exhibition opportunities at Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Sponsorship, Physics Exhibitor"
     },
     "guidelines": {
-      "title": "Guidelines | SCON Physics 2027",
-      "description": "Speaker, poster and participant guidelines for SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Guidelines"
+      "title": "Guidelines | Physics Annual Congress",
+      "description": "Speaker, poster and participant guidelines for Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Guidelines"
     },
     "faqs": {
-      "title": "FAQs | SCON Physics 2027",
-      "description": "Frequently asked questions about SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 FAQ"
+      "title": "FAQs | Physics Annual Congress",
+      "description": "Frequently asked questions about Physics Annual Congress.",
+      "keywords": "Physics Annual Congress FAQ"
     },
     "list_of_topics": {
-      "title": "List of Topics | SCON Physics 2027",
-      "description": "Full list of session topics across the 16 scientific topics of SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Topics, Physics Session Topics"
+      "title": "List of Topics | Physics Annual Congress",
+      "description": "Full list of session topics across the 16 scientific topics of Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Topics, Physics Session Topics"
     },
     "conferences_gallery": {
-      "title": "Past Conferences Gallery | SCON Physics 2027",
+      "title": "Past Conferences Gallery | Physics Annual Congress",
       "description": "Photos and highlights from previous editions of our physics conferences.",
-      "keywords": "SCON Physics 2027 Gallery, Past Physics Conferences"
+      "keywords": "Physics Annual Congress Gallery, Past Physics Conferences"
     },
     "privacy": {
-      "title": "Privacy Policy | SCON Physics 2027",
-      "description": "Privacy policy for SCON Physics 2027.",
-      "keywords": "SCON Physics 2027 Privacy"
+      "title": "Privacy Policy | Physics Annual Congress",
+      "description": "Privacy policy for Physics Annual Congress.",
+      "keywords": "Physics Annual Congress Privacy"
     },
     "terms": {
-      "title": "Terms of Use | SCON Physics 2027",
-      "description": "Terms of use for the SCON Physics 2027 website.",
-      "keywords": "SCON Physics 2027 Terms"
+      "title": "Terms of Use | Physics Annual Congress",
+      "description": "Terms of use for the Physics Annual Congress website.",
+      "keywords": "Physics Annual Congress Terms"
     },
     "contact": {
-      "title": "Contact Us | SCON Physics 2027",
-      "description": "Get in touch with the SCON Physics 2027 organizing team.",
-      "keywords": "SCON Physics 2027 Contact, Physics Medicine Conference"
+      "title": "Contact Us | Physics Annual Congress",
+      "description": "Get in touch with the Physics Annual Congress organizing team.",
+      "keywords": "Physics Annual Congress Contact, Physics Medicine Conference"
     }
   }
 }

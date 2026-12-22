@@ -1,10 +1,10 @@
 {
-  "name": "Global Congress on Plant Science, Botany & Crop Science",
-  "short": "SCON Plant 2027",
+  "name": "Annual Congress on Plant Science, Botany & Crop Science",
+  "short": "Plant Science Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "Global Congress on Plant Science, Botany & Crop Science",
-  "edition": "Global Congress · Hybrid",
+  "tagline": "Annual Congress on Plant Science, Botany & Crop Science",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 6–7, 2027",
@@ -21,7 +21,7 @@
     "Living Soils"
   ],
   "theme_blurb": "Feeding a Hotter Planet — Precision Breeding, Resilient Crops, Living Soils.",
-  "hero_title_lead": "Global Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Plant Science, Botany & Crop Science",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for plant biologists, botanists, crop scientists, geneticists, pathologists and agronomists — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Feeding a Hotter Planet.",
-  "about_lead": "SCON Plant Science 2027 brings plant biologists, botanists, crop scientists, plant geneticists, pathologists and agronomists together to work through what comes next.",
+  "about_lead": "Plant Science Annual Congress brings plant biologists, botanists, crop scientists, plant geneticists, pathologists and agronomists together to work through what comes next.",
   "about_body": "Plant science has spent a century raising yield. It now has to defend it. Heat and drought are reducing harvests, new strains of wheat blast and banana wilt are moving across continents, and fertiliser has become one of agriculture's largest emissions sources.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

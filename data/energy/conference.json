@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Energy, Power & Sustainable Fuels",
-  "short": "SCON Energy 2027",
+  "name": "Annual Congress on Energy, Power & Sustainable Fuels",
+  "short": "Energy Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Energy, Power & Sustainable Fuels",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Energy, Power & Sustainable Fuels",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 2–3, 2027",
@@ -21,7 +21,7 @@
     "the Reinvented Grid"
   ],
   "theme_blurb": "Powering the AI Century — Storage, Fuels and the Reinvented Grid.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Energy, Power & Sustainable Fuels",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for energy engineers, electrochemists, power systems researchers and fuel scientists — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Powering the AI Century.",
-  "about_lead": "SCON Energy 2027 gathers energy engineers, electrochemists, power systems researchers, fuel scientists and energy economists to work through the transition together.",
+  "about_lead": "Energy Annual Congress gathers energy engineers, electrochemists, power systems researchers, fuel scientists and energy economists to work through the transition together.",
   "about_body": "For twenty years electricity demand in advanced economies barely moved. That era ended abruptly. Data centres are now signing power purchase agreements for nuclear output, reviving reactors and reshaping grid planning.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

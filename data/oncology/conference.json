@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Oncology, Cancer Biology & Immunotherapy",
-  "short": "SCON Onco 2027",
+  "name": "Annual Congress on Oncology, Cancer Biology & Immunotherapy",
+  "short": "Oncology Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Oncology, Cancer Biology & Immunotherapy",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Oncology, Cancer Biology & Immunotherapy",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "OCTOBER 18–19, 2027",
@@ -21,7 +21,7 @@
     "Durable Cures"
   ],
   "theme_blurb": "Rewriting Cancer — Precision Targets, Engineered Immunity, Durable Cures.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Oncology, Cancer Biology & Immunotherapy",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in Singapore for oncologists, cancer biologists, tumour immunologists and translational scientists — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Rewriting Cancer.",
-  "about_lead": "SCON Oncology 2027 brings together medical, surgical and radiation oncologists, cancer biologists, tumour immunologists, translational scientists and the cell and gene therapy teams turning laboratory findings into treatments.",
+  "about_lead": "Oncology Annual Congress brings together medical, surgical and radiation oncologists, cancer biologists, tumour immunologists, translational scientists and the cell and gene therapy teams turning laboratory findings into treatments.",
   "about_body": "Oncology is in the middle of the most productive decade in its history. Antibody-drug conjugates have turned once-untreatable tumours into manageable disease, and targets written off for forty years as undruggable are now yielding.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

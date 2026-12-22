@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Reproductive Medicine, Fertility & Women's Health",
-  "short": "SCON Repro 2027",
+  "name": "Annual Congress on Reproductive Medicine, Fertility & Women's Health",
+  "short": "Reproductive Health Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Reproductive Medicine, Fertility & Women's Health",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Reproductive Medicine, Fertility & Women's Health",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 6–7, 2027",
@@ -20,7 +20,7 @@
     "Women's Health"
   ],
   "theme_blurb": "From Embryo to Equity — The New Science of Reproductive and Women's Health.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Reproductive Medicine, Fertility & Women's Health",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for fertility specialists, embryologists, obstetricians, gynaecologists and women's health researchers — in person and online.",
@@ -87,7 +87,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "From Embryo to Equity.",
-  "about_lead": "SCON Reproductive Health 2027 brings together reproductive medicine and fertility specialists, embryologists, obstetricians and gynaecologists, reproductive endocrinologists, andrologists and women's health researchers.",
+  "about_lead": "Reproductive Health Annual Congress brings together reproductive medicine and fertility specialists, embryologists, obstetricians and gynaecologists, reproductive endocrinologists, andrologists and women's health researchers.",
   "about_body": "In the laboratory, reproductive biology is approaching in-vitro gametogenesis—generating eggs and sperm from ordinary cells—which would change the meaning of infertility.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

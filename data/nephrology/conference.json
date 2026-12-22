@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Nephrology, Urology & Kidney Transplantation",
-  "short": "SCON Nephro 2027",
+  "name": "Annual Congress on Nephrology, Urology & Kidney Transplantation",
+  "short": "Renal Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Nephrology, Urology & Kidney Transplantation",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Nephrology, Urology & Kidney Transplantation",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 6–7, 2027",
@@ -21,7 +21,7 @@
     "New Hope"
   ],
   "theme_blurb": "Beyond Dialysis — New Drugs, New Organs, New Hope.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Nephrology, Urology & Kidney Transplantation",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for nephrologists, urologists, transplant surgeons and kidney researchers — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Beyond Dialysis.",
-  "about_lead": "SCON Nephrology 2027 convenes nephrologists, urologists, transplant surgeons and physicians, dialysis specialists, renal pathologists and kidney researchers.",
+  "about_lead": "Renal Annual Congress convenes nephrologists, urologists, transplant surgeons and physicians, dialysis specialists, renal pathologists and kidney researchers.",
   "about_body": "Nephrology spent decades with few genuinely new treatments. That has reversed completely. A class of drugs developed for diabetes turned out to protect kidneys, and IgA nephropathy, long managed by watching, now has a pipeline of approved therapies.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

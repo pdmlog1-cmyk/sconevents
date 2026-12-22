@@ -1,89 +1,89 @@
 {
   "pages": {
     "index": {
-      "title": "World Congress on Nanotechnology & Materials Science | SCON Nano 2027 Barcelona",
-      "description": "Join SCON Nano 2027 — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
-      "keywords": "Nanotechnology Conference, SCON Nano 2027, Nanotechnology 2027"
+      "title": "Annual Congress on Nanotechnology & Materials Science | Nanotech Annual Congress Barcelona",
+      "description": "Join Nanotech Annual Congress — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
+      "keywords": "Nanotechnology Conference, Nanotech Annual Congress, Nanotechnology 2027"
     },
     "sessions": {
-      "title": "Sessions & Tracks | SCON Nano 2027",
-      "description": "Explore the 35 scientific topics of SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Sessions, Nanotechnology Tracks"
+      "title": "Sessions & Tracks | Nanotech Annual Congress",
+      "description": "Explore the 35 scientific topics of Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Sessions, Nanotechnology Tracks"
     },
     "scientific_program": {
-      "title": "Scientific Program | SCON Nano 2027",
-      "description": "Full two-day scientific program for SCON Nano 2027 — keynotes, plenary, parallel tracks, posters and workshops.",
-      "keywords": "SCON Nano 2027 Program, Nanotechnology Schedule"
+      "title": "Scientific Program | Nanotech Annual Congress",
+      "description": "Full two-day scientific program for Nanotech Annual Congress — keynotes, plenary, parallel tracks, posters and workshops.",
+      "keywords": "Nanotech Annual Congress Program, Nanotechnology Schedule"
     },
     "speakers": {
-      "title": "Keynote & Invited Speakers | SCON Nano 2027",
-      "description": "Meet keynote, plenary and invited speakers presenting at SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Speakers, Nanotechnology Keynote"
+      "title": "Keynote & Invited Speakers | Nanotech Annual Congress",
+      "description": "Meet keynote, plenary and invited speakers presenting at Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Speakers, Nanotechnology Keynote"
     },
     "committee": {
-      "title": "Committee | SCON Nano 2027",
-      "description": "Organizing, scientific and advisory committee members guiding SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Committee, Nanotechnology Organizing Committee"
+      "title": "Committee | Nanotech Annual Congress",
+      "description": "Organizing, scientific and advisory committee members guiding Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Committee, Nanotechnology Organizing Committee"
     },
     "submit_abstract": {
-      "title": "Submit Abstract | SCON Nano 2027",
-      "description": "Submit your abstract for SCON Nano 2027. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
-      "keywords": "SCON Nano 2027 Abstract Submission, Nanotechnology Call for Papers"
+      "title": "Submit Abstract | Nanotech Annual Congress",
+      "description": "Submit your abstract for Nanotech Annual Congress. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
+      "keywords": "Nanotech Annual Congress Abstract Submission, Nanotechnology Call for Papers"
     },
     "register": {
-      "title": "Register | SCON Nano 2027",
-      "description": "Register for SCON Nano 2027. Early bird, standard and on-site fees for speakers, delegates and students.",
-      "keywords": "SCON Nano 2027 Registration, Nanotechnology Conference Fees"
+      "title": "Register | Nanotech Annual Congress",
+      "description": "Register for Nanotech Annual Congress. Early bird, standard and on-site fees for speakers, delegates and students.",
+      "keywords": "Nanotech Annual Congress Registration, Nanotechnology Conference Fees"
     },
     "register_details": {
-      "title": "Registration Details | SCON Nano 2027",
-      "description": "Detailed pricing breakdown for SCON Nano 2027 — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
-      "keywords": "SCON Nano 2027 Pricing, Nanotechnology Registration Fees"
+      "title": "Registration Details | Nanotech Annual Congress",
+      "description": "Detailed pricing breakdown for Nanotech Annual Congress — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
+      "keywords": "Nanotech Annual Congress Pricing, Nanotechnology Registration Fees"
     },
     "venue": {
-      "title": "Venue | SCON Nano 2027",
-      "description": "Venue and travel information for SCON Nano 2027 in Barcelona.",
-      "keywords": "SCON Nano 2027 Venue, Nanotechnology Conference Barcelona"
+      "title": "Venue | Nanotech Annual Congress",
+      "description": "Venue and travel information for Nanotech Annual Congress in Barcelona.",
+      "keywords": "Nanotech Annual Congress Venue, Nanotechnology Conference Barcelona"
     },
     "sponsor_exhibitor": {
-      "title": "Sponsorship & Exhibition | SCON Nano 2027",
-      "description": "Sponsorship and exhibition opportunities at SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Sponsorship, Nanotechnology Exhibitor"
+      "title": "Sponsorship & Exhibition | Nanotech Annual Congress",
+      "description": "Sponsorship and exhibition opportunities at Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Sponsorship, Nanotechnology Exhibitor"
     },
     "guidelines": {
-      "title": "Guidelines | SCON Nano 2027",
-      "description": "Speaker, poster and participant guidelines for SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Guidelines"
+      "title": "Guidelines | Nanotech Annual Congress",
+      "description": "Speaker, poster and participant guidelines for Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Guidelines"
     },
     "faqs": {
-      "title": "FAQs | SCON Nano 2027",
-      "description": "Frequently asked questions about SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 FAQ"
+      "title": "FAQs | Nanotech Annual Congress",
+      "description": "Frequently asked questions about Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress FAQ"
     },
     "list_of_topics": {
-      "title": "List of Topics | SCON Nano 2027",
-      "description": "Full list of session topics across the 35 scientific topics of SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Topics, Nanotechnology Session Topics"
+      "title": "List of Topics | Nanotech Annual Congress",
+      "description": "Full list of session topics across the 35 scientific topics of Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Topics, Nanotechnology Session Topics"
     },
     "conferences_gallery": {
-      "title": "Past Conferences Gallery | SCON Nano 2027",
+      "title": "Past Conferences Gallery | Nanotech Annual Congress",
       "description": "Photos and highlights from previous editions of our nanotechnology conferences.",
-      "keywords": "SCON Nano 2027 Gallery, Past Nanotechnology Conferences"
+      "keywords": "Nanotech Annual Congress Gallery, Past Nanotechnology Conferences"
     },
     "privacy": {
-      "title": "Privacy Policy | SCON Nano 2027",
-      "description": "Privacy policy for SCON Nano 2027.",
-      "keywords": "SCON Nano 2027 Privacy"
+      "title": "Privacy Policy | Nanotech Annual Congress",
+      "description": "Privacy policy for Nanotech Annual Congress.",
+      "keywords": "Nanotech Annual Congress Privacy"
     },
     "terms": {
-      "title": "Terms of Use | SCON Nano 2027",
-      "description": "Terms of use for the SCON Nano 2027 website.",
-      "keywords": "SCON Nano 2027 Terms"
+      "title": "Terms of Use | Nanotech Annual Congress",
+      "description": "Terms of use for the Nanotech Annual Congress website.",
+      "keywords": "Nanotech Annual Congress Terms"
     },
     "contact": {
-      "title": "Contact Us | SCON Nano 2027",
-      "description": "Get in touch with the SCON Nano 2027 organizing team.",
-      "keywords": "SCON Nano 2027 Contact, Nanotechnology Medicine Conference"
+      "title": "Contact Us | Nanotech Annual Congress",
+      "description": "Get in touch with the Nanotech Annual Congress organizing team.",
+      "keywords": "Nanotech Annual Congress Contact, Nanotechnology Medicine Conference"
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Nanotechnology & Materials Science",
-  "short": "SCON Nano 2027",
+  "name": "Annual Congress on Nanotechnology & Materials Science",
+  "short": "Nanotech Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Nanotechnology & Materials Science",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Nanotechnology & Materials Science",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "NOVEMBER 21–22, 2027",
@@ -21,7 +21,7 @@
     "the Next Industrial Age"
   ],
   "theme_blurb": "Materials by Design — AI, Atoms and the Next Industrial Age.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Nanotechnology & Materials Science",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in Barcelona for materials scientists, nanotechnologists, chemists, physicists and engineers — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Materials by Design.",
-  "about_lead": "SCON Nanotechnology 2027 brings together materials scientists, nanotechnologists, chemists, physicists, engineers and industry teams across synthesis, characterization, devices, energy, medicine and manufacturing.",
+  "about_lead": "Nanotech Annual Congress brings together materials scientists, nanotechnologists, chemists, physicists, engineers and industry teams across synthesis, characterization, devices, energy, medicine and manufacturing.",
   "about_body": "Materials discovery is being rebuilt around AI, automation and atomic-scale control — from new 2D materials and quantum dots to self-driving laboratories.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

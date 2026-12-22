@@ -1,89 +1,89 @@
 {
   "pages": {
     "index": {
-      "title": "World Congress on Chemistry & Chemical Sciences | SCON Chem 2027 Barcelona",
-      "description": "Join SCON Chem 2027 — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
-      "keywords": "Chemistry Conference, SCON Chem 2027, Chemistry 2027"
+      "title": "Annual Congress on Chemistry & Chemical Sciences | Chemistry Annual Congress Barcelona",
+      "description": "Join Chemistry Annual Congress — November 21-22, 2027 in Barcelona. 9+ scientific tracks, keynotes from leading institutions.",
+      "keywords": "Chemistry Conference, Chemistry Annual Congress, Chemistry 2027"
     },
     "sessions": {
-      "title": "Sessions & Tracks | SCON Chem 2027",
-      "description": "Explore the 16 scientific topics of SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Sessions, Chemistry Tracks"
+      "title": "Sessions & Tracks | Chemistry Annual Congress",
+      "description": "Explore the 16 scientific topics of Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Sessions, Chemistry Tracks"
     },
     "scientific_program": {
-      "title": "Scientific Program | SCON Chem 2027",
-      "description": "Full two-day scientific program for SCON Chem 2027 — keynotes, plenary, parallel tracks, posters and workshops.",
-      "keywords": "SCON Chem 2027 Program, Chemistry Schedule"
+      "title": "Scientific Program | Chemistry Annual Congress",
+      "description": "Full two-day scientific program for Chemistry Annual Congress — keynotes, plenary, parallel tracks, posters and workshops.",
+      "keywords": "Chemistry Annual Congress Program, Chemistry Schedule"
     },
     "speakers": {
-      "title": "Keynote & Invited Speakers | SCON Chem 2027",
-      "description": "Meet keynote, plenary and invited speakers presenting at SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Speakers, Chemistry Keynote"
+      "title": "Keynote & Invited Speakers | Chemistry Annual Congress",
+      "description": "Meet keynote, plenary and invited speakers presenting at Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Speakers, Chemistry Keynote"
     },
     "committee": {
-      "title": "Committee | SCON Chem 2027",
-      "description": "Organizing, scientific and advisory committee members guiding SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Committee, Chemistry Organizing Committee"
+      "title": "Committee | Chemistry Annual Congress",
+      "description": "Organizing, scientific and advisory committee members guiding Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Committee, Chemistry Organizing Committee"
     },
     "submit_abstract": {
-      "title": "Submit Abstract | SCON Chem 2027",
-      "description": "Submit your abstract for SCON Chem 2027. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
-      "keywords": "SCON Chem 2027 Abstract Submission, Chemistry Call for Papers"
+      "title": "Submit Abstract | Chemistry Annual Congress",
+      "description": "Submit your abstract for Chemistry Annual Congress. Oral and poster presentations welcome. Deadline: the published abstract deadline.",
+      "keywords": "Chemistry Annual Congress Abstract Submission, Chemistry Call for Papers"
     },
     "register": {
-      "title": "Register | SCON Chem 2027",
-      "description": "Register for SCON Chem 2027. Early bird, standard and on-site fees for speakers, delegates and students.",
-      "keywords": "SCON Chem 2027 Registration, Chemistry Conference Fees"
+      "title": "Register | Chemistry Annual Congress",
+      "description": "Register for Chemistry Annual Congress. Early bird, standard and on-site fees for speakers, delegates and students.",
+      "keywords": "Chemistry Annual Congress Registration, Chemistry Conference Fees"
     },
     "register_details": {
-      "title": "Registration Details | SCON Chem 2027",
-      "description": "Detailed pricing breakdown for SCON Chem 2027 — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
-      "keywords": "SCON Chem 2027 Pricing, Chemistry Registration Fees"
+      "title": "Registration Details | Chemistry Annual Congress",
+      "description": "Detailed pricing breakdown for Chemistry Annual Congress — phases, categories, inclusions, group discounts, hotel rates and cancellation policy.",
+      "keywords": "Chemistry Annual Congress Pricing, Chemistry Registration Fees"
     },
     "venue": {
-      "title": "Venue | SCON Chem 2027",
-      "description": "Venue and travel information for SCON Chem 2027 in Barcelona.",
-      "keywords": "SCON Chem 2027 Venue, Chemistry Conference Barcelona"
+      "title": "Venue | Chemistry Annual Congress",
+      "description": "Venue and travel information for Chemistry Annual Congress in Barcelona.",
+      "keywords": "Chemistry Annual Congress Venue, Chemistry Conference Barcelona"
     },
     "sponsor_exhibitor": {
-      "title": "Sponsorship & Exhibition | SCON Chem 2027",
-      "description": "Sponsorship and exhibition opportunities at SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Sponsorship, Chemistry Exhibitor"
+      "title": "Sponsorship & Exhibition | Chemistry Annual Congress",
+      "description": "Sponsorship and exhibition opportunities at Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Sponsorship, Chemistry Exhibitor"
     },
     "guidelines": {
-      "title": "Guidelines | SCON Chem 2027",
-      "description": "Speaker, poster and participant guidelines for SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Guidelines"
+      "title": "Guidelines | Chemistry Annual Congress",
+      "description": "Speaker, poster and participant guidelines for Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Guidelines"
     },
     "faqs": {
-      "title": "FAQs | SCON Chem 2027",
-      "description": "Frequently asked questions about SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 FAQ"
+      "title": "FAQs | Chemistry Annual Congress",
+      "description": "Frequently asked questions about Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress FAQ"
     },
     "list_of_topics": {
-      "title": "List of Topics | SCON Chem 2027",
-      "description": "Full list of session topics across the 16 scientific topics of SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Topics, Chemistry Session Topics"
+      "title": "List of Topics | Chemistry Annual Congress",
+      "description": "Full list of session topics across the 16 scientific topics of Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Topics, Chemistry Session Topics"
     },
     "conferences_gallery": {
-      "title": "Past Conferences Gallery | SCON Chem 2027",
+      "title": "Past Conferences Gallery | Chemistry Annual Congress",
       "description": "Photos and highlights from previous editions of our chemistry conferences.",
-      "keywords": "SCON Chem 2027 Gallery, Past Chemistry Conferences"
+      "keywords": "Chemistry Annual Congress Gallery, Past Chemistry Conferences"
     },
     "privacy": {
-      "title": "Privacy Policy | SCON Chem 2027",
-      "description": "Privacy policy for SCON Chem 2027.",
-      "keywords": "SCON Chem 2027 Privacy"
+      "title": "Privacy Policy | Chemistry Annual Congress",
+      "description": "Privacy policy for Chemistry Annual Congress.",
+      "keywords": "Chemistry Annual Congress Privacy"
     },
     "terms": {
-      "title": "Terms of Use | SCON Chem 2027",
-      "description": "Terms of use for the SCON Chem 2027 website.",
-      "keywords": "SCON Chem 2027 Terms"
+      "title": "Terms of Use | Chemistry Annual Congress",
+      "description": "Terms of use for the Chemistry Annual Congress website.",
+      "keywords": "Chemistry Annual Congress Terms"
     },
     "contact": {
-      "title": "Contact Us | SCON Chem 2027",
-      "description": "Get in touch with the SCON Chem 2027 organizing team.",
-      "keywords": "SCON Chem 2027 Contact, Chemistry Medicine Conference"
+      "title": "Contact Us | Chemistry Annual Congress",
+      "description": "Get in touch with the Chemistry Annual Congress organizing team.",
+      "keywords": "Chemistry Annual Congress Contact, Chemistry Medicine Conference"
     }
   }
 }

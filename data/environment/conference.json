@@ -1,10 +1,10 @@
 {
-  "name": "Global Congress on Environmental Science, Water & Sustainability",
-  "short": "SCON Enviro 2027",
+  "name": "Annual Congress on Environmental Science, Water & Sustainability",
+  "short": "Environmental Science Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "Global Congress on Environmental Science, Water & Sustainability",
-  "edition": "Global Congress · Hybrid",
+  "tagline": "Annual Congress on Environmental Science, Water & Sustainability",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 2–3, 2027",
@@ -20,7 +20,7 @@
     "the Circular Planet"
   ],
   "theme_blurb": "Beyond Net Zero — Water Security and the Circular Planet.",
-  "hero_title_lead": "Global Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Environmental Science, Water & Sustainability",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for environmental scientists, water specialists, climate researchers and ecologists — in person and online.",
@@ -87,7 +87,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Beyond Net Zero.",
-  "about_lead": "SCON Environment 2027 brings together environmental chemists and engineers, water and wastewater specialists, climate and sustainability researchers, ecologists and the policy scientists who turn evidence into regulation.",
+  "about_lead": "Environmental Science Annual Congress brings together environmental chemists and engineers, water and wastewater specialists, climate and sustainability researchers, ecologists and the policy scientists who turn evidence into regulation.",
   "about_body": "Six of the nine planetary boundaries that keep Earth habitable have now been crossed. Chemicals engineered to never break down are in rainwater on every continent, and plastic particles have been found in human blood, placenta and brain tissue.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [

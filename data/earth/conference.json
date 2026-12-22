@@ -1,10 +1,10 @@
 {
-  "name": "World Congress on Earth Sciences, Oceanography & Atmospheric Sciences",
-  "short": "SCON Earth 2027",
+  "name": "Annual Congress on Earth Sciences, Oceanography & Atmospheric Sciences",
+  "short": "Earth Sciences Annual Congress",
   "initials": "SCON",
   "year_suffix": "27",
-  "tagline": "World Congress on Earth Sciences, Oceanography & Atmospheric Sciences",
-  "edition": "World Congress · Hybrid",
+  "tagline": "Annual Congress on Earth Sciences, Oceanography & Atmospheric Sciences",
+  "edition": "Annual Congress · Hybrid",
   "volume": "Vol. I",
   "issue": "No. 1",
   "dateline": "DECEMBER 2–3, 2027",
@@ -21,7 +21,7 @@
     "the AI Forecast"
   ],
   "theme_blurb": "Earth Under Observation — Tipping Points, Deep Oceans and the AI Forecast.",
-  "hero_title_lead": "World Congress on",
+  "hero_title_lead": "Annual Congress on",
   "hero_title_main": "Earth Sciences, Oceanography & Atmospheric Sciences",
   "hero_title_year": "2027",
   "hero_subtitle": "Two focused days in London for geologists, oceanographers, atmospheric scientists and Earth-system modellers — in person and online.",
@@ -88,7 +88,7 @@
   "early_bird_deadline": "",
   "about_eyebrow": "Welcome Message",
   "about_heading": "Earth Under Observation.",
-  "about_lead": "SCON Earth Sciences 2027 convenes geologists, oceanographers, atmospheric scientists, geophysicists, hydrologists and Earth-system modellers across the full observing chain, from seafloor to satellite.",
+  "about_lead": "Earth Sciences Annual Congress convenes geologists, oceanographers, atmospheric scientists, geophysicists, hydrologists and Earth-system modellers across the full observing chain, from seafloor to satellite.",
   "about_body": "Earth science has just lived through two upheavals at once. Machine-learning models now produce global weather forecasts in minutes that rival the best physics-based systems built over fifty years.",
   "about_image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=900&q=80",
   "stats": [
