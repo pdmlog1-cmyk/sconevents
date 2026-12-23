@@ -85,7 +85,7 @@ const PHOTO_FOCUS: Record<string, string> = {
   physicalmedicine: '74% 60%',
   surgery: '86% 35%',
   /* SCON 2027 congresses: speaker photo on the right of the banner */
-  microbiology: '72% 40%', oncology: '72% 40%', genomics: '72% 40%', veterinary: '72% 40%',
+  microbiology: '72% 40%', oncology: '72% 40%', precisionmedicine: '72% 40%', veterinary: '72% 40%',
   environment: '72% 40%', earth: '72% 40%', energy: '72% 40%', nano: '72% 40%',
   chemistry: '72% 40%', physics: '72% 40%', engineering: '72% 40%', plantscience: '72% 40%',
   diagnostics: '72% 40%', reproductive: '72% 40%', nephrology: '72% 40%',

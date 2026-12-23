@@ -6,6 +6,13 @@ const nextConfig = {
   // the worker being killed mid-compile.
   experimental: { cpus: 1, workerThreads: false },
   productionBrowserSourceMaps: false,
+  // the precision-medicine landing page moved from /genomics to /precisionmedicine
+  async redirects() {
+    return [
+      { source: '/genomics', destination: '/precisionmedicine', permanent: true },
+      { source: '/genomics/:path*', destination: '/precisionmedicine/:path*', permanent: true },
+    ];
+  },
   images: {
     remotePatterns: [
       { protocol: 'https', hostname: 'images.unsplash.com' },

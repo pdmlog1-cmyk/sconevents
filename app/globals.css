@@ -15600,8 +15600,8 @@ textarea.is-invalid {
 .gx--environment .lpb-foot { background: var(--ink-deep); }
 .gx--veterinary { --lockup-scale: 1.3; }
 .gx--veterinary .lpb-foot { background: var(--ink-deep); }
-.gx--genomics { --lockup-scale: 1.3; }
-.gx--genomics .lpb-foot { background: var(--ink-deep); }
+.gx--precisionmedicine { --lockup-scale: 1.3; }
+.gx--precisionmedicine .lpb-foot { background: var(--ink-deep); }
 .gx--oncology { --lockup-scale: 1.3; }
 .gx--oncology .lpb-foot { background: var(--ink-deep); }
 

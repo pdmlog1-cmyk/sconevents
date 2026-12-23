@@ -286,7 +286,7 @@ export const CONFERENCES: ConferenceMeta[] = [
     },
   },
   {
-    slug: 'genomics',
+    slug: 'precisionmedicine',
     name: 'Annual Congress on Precision Medicine, Genomics & Molecular Biology',
     short: 'Precision Medicine Annual Congress',
     mainSiteUrl: 'https://precisionmedicinemeetings.com',

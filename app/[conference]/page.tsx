@@ -22,6 +22,8 @@ function getLogoName(slug: string): string {
     'neurology', 'obesity', 'pharmaceutical', 'physicalmedicine', 'surgery',
     'microbiology', 'oncology', 'genomics', 'veterinary', 'environment', 'earth', 'energy', 'nano', 'chemistry', 'physics', 'engineering', 'plantscience', 'diagnostics', 'reproductive', 'nephrology'
   ];
+  // the precision-medicine congress keeps its original genomics logo files
+  if (prefix === 'precisionmedicine') return 'genomics';
   return validLogos.includes(prefix) ? prefix : 'cardiology';
 }
 
@@ -32,7 +34,7 @@ export async function generateMetadata({ params }: PageProps) {
 
   const logoName = getLogoName(conference);
   // SCON 2027 congresses have their own client favicons (public/favicons/<slug>.png)
-  const sconFav = ['microbiology', 'oncology', 'genomics', 'veterinary', 'environment', 'earth', 'energy', 'nano',
+  const sconFav = ['microbiology', 'oncology', 'precisionmedicine', 'veterinary', 'environment', 'earth', 'energy', 'nano',
     'chemistry', 'physics', 'engineering', 'plantscience', 'diagnostics', 'reproductive', 'nephrology'];
   const fav = sconFav.includes(conference) ? `/favicons/${conference}.png` : `/logos/${logoName}.svg`;
 
